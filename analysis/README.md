@@ -1,0 +1,5 @@
+# Reproducing the analysis
+
+The source manifest lists historical editions, permanent source URLs, rights information and SHA-256 hashes. The data files are the computed release, not an example corpus. Input cleaning used only the source witness’s authored prose, excluding editorial apparatus and verse passages. Some source witnesses cannot be mirrored under confirmed digital-encoding terms; retrieve those from their credited primary source rather than treating a missing local text path as missing analysis.
+
+The analysis scripts require Python 3, NumPy, SciPy and scikit-learn; annotation retrieval additionally uses lxml. Run the selection script against the acquired source-manifest files, then run `analyze.py` with the parameters appropriate to the published method metadata. The optional lexical resource and source-level POS annotations are described there. The source corpus may not reproduce identically if fetched from a changing URL; the recorded source hashes and dated source revisions identify the actual witnesses.
