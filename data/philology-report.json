@@ -8,13 +8,13 @@
   "hostedTextWitnesses": 63,
   "externalSourceOnly": 137,
   "cards": 200,
-  "editionCitationReported": 137,
-  "editionUnestablished": 63,
+  "editionCitationReported": 186,
+  "editionUnestablished": 14,
   "sourceLinkKnown": 200,
   "facsimileKnown": 0,
-  "firstPublicationFieldKnown": 144,
-  "editionYearFieldKnown": 134,
-  "sourcePageFieldKnown": 33,
+  "firstPublicationFieldKnown": 152,
+  "editionYearFieldKnown": 174,
+  "sourcePageFieldKnown": 53,
   "levelCounts": {
     "I": 63,
     "II": 0,
@@ -50,7 +50,8 @@
     "paragraphAnchorTextPreservation": "split segments joined byte-for-byte before DOM rendering"
   },
   "scopeNotes": [
-    "The 200 works and 200 analytic versions were not independently collated. Source citations are supplied as recorded by each digital source. The 200 internal analytical input versions are not all publicly republished; 137 are source-linked only. The source-only records do not receive a level I–IV. The six records explicitly omitting separate verse blocks are marked incomplete; completeness for the remaining analytical witnesses is unchecked. Title translations in metadata are not full translations."
+    "The 200 works and 200 analytic versions were not independently collated. Source citations are supplied as recorded by each digital source. The 200 internal analytical input versions are not all publicly republished; 137 are source-linked only. The source-only records do not receive a level I–IV. The six records explicitly omitting separate verse blocks are marked incomplete; completeness for the remaining analytical witnesses is unchecked. Title translations in metadata are not full translations.",
+    "Second metadata review examined saved pinned Wikisource HTML, upstream explicit imprint citations, all exact ELTeC source headers and Matavulj source imprint. No facsimile verified, no new collation or completeness review. The 14 unresolved Wikisource print witnesses are listed separately."
   ],
   "examples": {
     "hosted": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-b444eae39236",
@@ -136,7 +137,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-2e549f8545eb",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -147,7 +147,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-3623c9c8a2d4",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -158,7 +157,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-42c90a12caf6",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -169,7 +167,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-6bf180ea90d8",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -180,7 +177,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-93d306b66107",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -191,7 +187,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-a0f40f0781a8",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -202,7 +197,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-b27bb5108358",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -213,7 +207,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-bd864eaacacb",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -224,7 +217,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-c9117d33c06f",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -235,7 +227,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-d9da78c45f3e",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -246,7 +237,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-e108a0dcdbbc",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -257,7 +247,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-cipiko-e30183913031",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -268,7 +257,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-corovic-0ca80f375132",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -279,7 +267,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-corovic-3af61298b0f4",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -290,7 +277,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-corovic-6311a7641a38",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -301,7 +287,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-corovic-7c0f6becb878",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -312,7 +297,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-corovic-98b5b5a78416",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -323,7 +307,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-corovic-a55036ce7f8c",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -334,7 +317,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-corovic-ea698e5be431",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -345,7 +327,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-2dd0b010adad",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -356,7 +337,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-3130aa814e8b",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -367,7 +347,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-40cfe4a7884c",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -378,7 +357,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-4f0a0157ebdd",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -389,7 +367,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-52d799b31bf9",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -411,7 +388,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-914d0eed5a39",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -455,7 +431,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-b444eae39236",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -466,7 +441,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-b9940ad722db",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -477,7 +451,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-bf2da771f44a",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -488,7 +461,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-edf18471d7d6",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -499,7 +471,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-domanovic-f9b979e3135e",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -510,7 +481,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-08e28f5e9ea6",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -521,7 +491,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-21b7d32ee450",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -532,7 +501,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-2782bbd5557d",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -543,7 +511,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-50a19128aabf",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -565,7 +532,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-9269c03baafa",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -576,7 +542,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-b1b6a0b489dd",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -587,7 +552,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-cdaff4cb381c",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -598,7 +562,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-d3347dbf3856",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -609,7 +572,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-d5af04008083",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -620,7 +582,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-glisic-f8e3d0d36697",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -631,7 +592,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-kocic-081cb677000d",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -642,7 +602,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-kocic-0b32c0fafe08",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -653,7 +612,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-kocic-4214ff7125a8",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -664,7 +622,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-kocic-4b942a59d44e",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -675,7 +632,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-kocic-80323bf0ad0d",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -686,7 +642,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-kocic-afff96235d62",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -697,7 +652,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-kocic-f1506027a458",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -741,7 +695,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-lazarevic-ab7e48138552",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -774,7 +727,6 @@
       "dossierURL": "https://serbian-literature.github.io/philology/#stilus/wiki-stankovic-32abcbfc432f",
       "priority": 2,
       "issues": [
-        "print edition unestablished",
         "no source collation",
         "no facsimile verified"
       ]
@@ -2267,5 +2219,103 @@
   ],
   "checkpointCommit": "0bd7a91e116c892abaaa40c3d3a9df6e3cca5163",
   "dataManifestURL": "https://serbian-literature.github.io/stilus/data/philology.json",
-  "reportURL": "https://serbian-literature.github.io/stilus/data/philology-report.json"
+  "reportURL": "https://serbian-literature.github.io/stilus/data/philology-report.json",
+  "metadataSecondPass": {
+    "date": "2026-12-26",
+    "before": {
+      "editionEvidence": 137,
+      "editionTitle": 0,
+      "editionYear": 134,
+      "publisher": 0,
+      "publicationPlace": 0,
+      "printEditor": 0,
+      "sourcePage": 33,
+      "editor": 0,
+      "sourceType": 0,
+      "sourceCollation": 0,
+      "firstPublicationDate": 144,
+      "orthography": 14,
+      "facsimileURL": 0,
+      "editionReported": 137
+    },
+    "after": {
+      "editionEvidence": 186,
+      "editionTitle": 186,
+      "editionYear": 174,
+      "publisher": 186,
+      "publicationPlace": 182,
+      "printEditor": 29,
+      "sourcePage": 53,
+      "editor": 154,
+      "sourceType": 200,
+      "sourceCollation": 200,
+      "firstPublicationDate": 152,
+      "orthography": 14,
+      "facsimileURL": 0,
+      "editionReported": 186
+    },
+    "wikiPrintEvidence": {
+      "reported": 49,
+      "unestablished": 14
+    },
+    "wikiUnresolved": [
+      {
+        "id": "wiki-domanovic-a5e463556258",
+        "title": "Мртво море"
+      },
+      {
+        "id": "wiki-domanovic-9ffa0263a889",
+        "title": "Краљевић Марко по други пут међу Србима"
+      },
+      {
+        "id": "wiki-lazarevic-103bd2c3ce19",
+        "title": "Ветар"
+      },
+      {
+        "id": "wiki-stankovic-49b09a1892bd",
+        "title": "У ноћи"
+      },
+      {
+        "id": "wiki-stankovic-e8b13ecef65c",
+        "title": "Прва суза"
+      },
+      {
+        "id": "wiki-lazarevic-082af1f37de4",
+        "title": "Први пут с оцем на jутрење"
+      },
+      {
+        "id": "wiki-stankovic-58ec1b9f8e1a",
+        "title": "Његова Белка"
+      },
+      {
+        "id": "wiki-lazarevic-a88231af6afd",
+        "title": "На бунару"
+      },
+      {
+        "id": "wiki-lazarevic-db6f0ed82bb4",
+        "title": "Све ће то народ позлатити"
+      },
+      {
+        "id": "wiki-stankovic-eb2e61937510",
+        "title": "Станоја"
+      },
+      {
+        "id": "wiki-lazarevic-cb1f59eba808",
+        "title": "У добри час хајдуци!"
+      },
+      {
+        "id": "wiki-glisic-6891af866de8",
+        "title": "Учитељ"
+      },
+      {
+        "id": "wiki-domanovic-9d13f41ad9d6",
+        "title": "Замена"
+      },
+      {
+        "id": "wiki-domanovic-77a05cd515c1",
+        "title": "Вођа"
+      }
+    ],
+    "method": "Review saved source HTML and exact TEI headers; cite upstream Domanovic/Rastko title/source imprint; unknown when exact print witness not documented. No changes to text hashes, analyses or reliability levels."
+  }
 }
