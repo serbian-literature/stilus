@@ -9,3 +9,75 @@
 .site-header{background:#fffcf3}.brand img{border-color:#d3bc78}.brand:hover,a:hover{color:#674810}
 .stat{border-top-color:#c2a34f}.field input,.field select{border-color:#d6c9a9}.pill,.btn,.icon-btn{border-color:#d9cba7}.pill:hover,.btn:hover,.icon-btn:hover{background:#f5eacc}.graph-stage{background:radial-gradient(ellipse,#fffdf5,#f4eddc)}.meter{background:#e8dfc8}.meter i{background:#b69847}.work-card:hover{border-color:#b69a52}.badge{background:#f2e7c8;color:#77571d}th{background:#f4ead4;color:#76551f}tr:hover td{background:#faf5e8}.histogram i{background:#b89a4a}.quote{background:#faf5e8;border-left-color:#b9a36a}.footer-inner{color:#f3eddf}.footer-inner div div{color:#e2d6bc}footer{background:#6e5427}.languages button:last-child{border-left-color:#dfd2ae}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline-color:#ad8435}.inspector,.table-wrap{scrollbar-color:#bba36f transparent}
 .pill[aria-pressed=true]:hover,.pill[aria-pressed=true]:focus-visible{background:#84601f;color:white}
+
+/* Editorial template shared with Theoria: warm paper, genuine painting, Lora,
+   a quiet navigation row and consistent controls. Stilus remains ochre/gold. */
+:root{--paper:#f7f4ed;--white:#fffdf8;--ink:#3c3528;--muted:#68665c;--blue:#856300;--accent:#b58a21;--line:#d9d2c5;--panel:#f3eee1;--warm:#b58a21;--warn:#856300;--shadow:0 3px 14px #3b30200b;--display:Lora,Georgia,'Times New Roman',serif;--body:Arial,system-ui,sans-serif}
+body{background:var(--paper);color:var(--ink);font-size:15px}
+.shell{width:min(90%,1190px);max-width:none;padding-inline:0}
+.site-header{background:var(--white);border:0;box-shadow:0 2px 9px #3e312012;position:relative;z-index:3}
+.site-header::before{content:"";display:block;height:10px;background:#b58a21 url("https://serbian-literature.github.io/theoria/art/design/gallery/milicevic-beograd.jpg") center 62%/cover}
+.site-header .portal-return{padding-top:.42rem;padding-bottom:.12rem;line-height:1.2}
+.site-header .portal{display:inline;color:#766743;font:500 .73rem/1.3 Arial,sans-serif;margin:0;max-width:none}
+.site-header .portal:hover,.site-header .portal:focus-visible{color:#856300;text-decoration:underline;text-underline-offset:3px}
+.masthead{min-height:76px;padding:9px 0 12px;gap:clamp(12px,2vw,26px);display:flex;align-items:center;justify-content:space-between}
+.brand{gap:8px;flex:none;color:#856300;white-space:nowrap}
+.brand img{width:36px;height:42px;border:0;padding:0;object-fit:contain}
+.brand span{font:600 1.63rem/1.15 var(--display);letter-spacing:.015em;color:#856300}
+.site-header nav{display:flex;flex:1;justify-content:center;align-items:center;gap:clamp(5px,1.2vw,17px);min-height:0;flex-wrap:wrap;margin:0}
+.site-header nav a{font:500 .94rem/1.4 Arial,sans-serif;padding:9px 13px;border-radius:4px;box-shadow:none;white-space:nowrap;color:var(--ink)}
+.site-header nav a.active{box-shadow:none;font-weight:600;color:var(--white);background:#856300}
+.site-header nav a:hover:not(.active){background:#f0e8d3;color:#856300;text-decoration:none}
+.languages{display:flex;gap:6px;align-items:center;flex:none;margin:0}
+.language-sr,.language-en{display:flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:4px;background:#f4edde;padding:3px}
+.language-en{background:var(--white)}
+.languages button,.languages button:last-child{margin:0;padding:5px 8px;border:0;border-radius:3px;color:var(--ink);background:transparent;min-width:27px}
+.languages button[aria-pressed=true]{background:#856300;color:white}
+.languages button:hover:not([aria-pressed=true]){background:#e8d9ad;color:#856300}
+main{padding-top:0!important;padding-bottom:60px!important}
+.hero{background:#f7f3e9;border-bottom:1px solid var(--line);position:relative;margin:0 calc(50% - 50vw) 0;padding:clamp(30px,4.2vw,62px) max(5vw,calc((100vw - 1190px)/2));display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(25px,4.2vw,64px);align-items:center}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:#b58a21 url("https://serbian-literature.github.io/theoria/art/design/gallery/milicevic-beograd.jpg") center 89%/cover}
+.hero-copy{padding:0}
+.eyebrow{font-weight:600;font-size:.72rem;letter-spacing:.13em;color:#856300;margin:0 0 10px}
+.hero h1{font:600 clamp(3.35rem,5.75vw,6.05rem)/1.05 var(--display);letter-spacing:-.025em;margin:0 0 18px;color:#856300}
+.hero .project-intro{font:400 clamp(1.16rem,1.45vw,1.36rem)/1.65 var(--display);max-width:29em;color:#5f5a4b;margin:0}
+.portal-inline{font-weight:600;color:#856300;text-decoration:underline;text-decoration-color:#bd9f51;text-underline-offset:4px}
+.portal-inline:hover{color:#604800;text-decoration:underline}
+.artwork img{border:4px solid #fffdf8;outline:1px solid #c9b993;padding:0;box-shadow:0 7px 22px #493f2e18}
+.hero-art{max-width:none;width:100%;justify-self:auto}
+.hero-art img{width:100%;height:clamp(190px,23vw,330px);object-fit:cover;object-position:50% 48%;display:block}
+.artwork figcaption{padding-top:7px;color:#68665c;font:.75rem/1.5 Arial,sans-serif}
+.artwork figcaption strong{color:#856300;font-weight:600;display:inline;margin-right:9px}
+.stats{gap:clamp(10px,1.4vw,18px);margin:32px 0 37px}
+.stat{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:116px;padding:21px 20px 18px;background:var(--white);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow)}
+.stat::before{content:"";position:absolute;top:0;left:0;right:0;height:7px;background:#b58a21 url("https://serbian-literature.github.io/theoria/art/design/gallery/milicevic-beograd.jpg") 0% 50%/320% auto}
+.stat:nth-child(2)::before{background-position:50% 50%}.stat:nth-child(3)::before{background-position:100% 50%}
+.stat strong{font:600 clamp(1.45rem,2.6vw,2.05rem)/1.2 var(--display);color:#856300;font-variant-numeric:tabular-nums}
+.stat span{font-size:.86rem;color:var(--muted);margin-top:6px}
+.section-header h2{font:600 clamp(1.7rem,2.7vw,2.1rem)/1.25 var(--display);color:var(--ink)}
+.page-head{padding-top:36px}.page-head h1{font-weight:600;color:#856300;letter-spacing:-.02em}.page-head .intro{font:1.04rem/1.65 var(--display);color:var(--muted)}
+.panel,.card,.work-card{background:var(--white);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow)}
+.work-card{min-height:145px}.work-card:hover{border-color:#c9b278;background:#fbf9f2}.work-card h3 a{font-weight:600;color:var(--ink)}
+.field input,.field select,.btn,.pill,.icon-btn{background:var(--white);border-color:var(--line);border-radius:4px}
+.btn.primary,.pill[aria-pressed=true]{background:#856300;color:var(--white);border-color:#856300}
+.btn:hover,.pill:hover,.icon-btn:hover{background:#f0e8d3;color:var(--ink)}
+.pill[aria-pressed=true]:hover{background:#856300;color:var(--white)}
+.graph-quick .field{max-width:38rem}
+.advanced-filters{margin-top:14px;border-top:1px solid var(--line);padding-top:11px}
+.advanced-filters>summary{font-weight:600;color:#856300;cursor:pointer;font-size:.89rem;list-style-position:inside;padding:2px 0 4px}
+.advanced-filters .controls-grid{margin-top:11px}
+.graph-stage{background:radial-gradient(ellipse,#fffdf8 0%,#f4f0e5 100%);border:1px solid #d3c9b2}
+.graph-stage canvas{height:clamp(435px,63vh,730px)}
+.inspector{background:#fffdf8}
+.graph-meta{font-size:.84rem;color:#5c5649}
+.legend{font-size:.73rem}
+.reader{font:1.15rem/1.85 var(--display)}
+footer{background:#514631}
+.footer-art{height:clamp(40px,5vw,84px);background:#b58a21 url("https://serbian-literature.github.io/theoria/art/design/gallery/milovanovic-hilandar.jpg") center 52%/cover;border-bottom:4px solid #927639}
+.footer-inner{color:#f1ece2;padding-block:25px}
+.footer-inner strong{font:600 1.6rem/1.2 var(--display);letter-spacing:.015em}
+.footer-inner div div{color:#e1d5b9;font-size:.81rem}
+@media(max-width:1000px){.site-header nav{gap:4px}.site-header nav a{padding:9px 10px;font-size:.87rem}.brand span{font-size:1.4rem}.masthead{gap:12px}.hero{gap:30px}}
+@media(max-width:800px){.site-header::before{height:8px}.masthead{display:grid;grid-template-columns:1fr auto;gap:10px;padding:8px 0}.site-header nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;gap:4px 7px}.site-header nav a{font-size:.9rem;padding:8px 11px}.languages{grid-column:2;grid-row:1}.hero{padding-block:32px 38px}.hero h1{font-size:clamp(2.8rem,7vw,4.1rem)}.hero .project-intro{font-size:1.06rem}.hero-art img{height:auto}.graph-stage canvas{height:520px}}
+@media(max-width:620px){.hero{grid-template-columns:1fr;padding:27px 5vw 31px;gap:21px}.hero h1{font-size:clamp(3rem,10vw,4.1rem);margin-bottom:12px}.hero .project-intro{max-width:none}.hero-art{width:100%}.hero-art img{height:auto;aspect-ratio:1.8;object-fit:cover}.site-header nav{gap:2px 5px}.site-header nav a{font-size:12px;padding:7px 10px}.brand img{width:29px;height:34px}.brand span{font-size:1.22rem}.stats{gap:7px;margin:22px 0 28px}.stat{padding:14px 11px 12px;min-height:89px}.stat strong{font-size:clamp(1.06rem,3.65vw,1.43rem)}.stat span{font-size:.73rem}.graph-stage canvas{height:440px}.graph-quick .field{max-width:none}.footer-inner{padding-block:18px}}
+@media(max-width:390px){.site-header .portal{display:inline}.language-sr,.language-en{padding:2px}.languages button,.languages button:last-child{padding:5px 6px}.site-header nav a{padding:7px 8px}.masthead{gap:7px}.stat strong{font-size:1rem}.graph-stage canvas{height:375px}.graph-tabs{gap:5px}.pill{padding:6px 8px;font-size:.79rem}}
