@@ -10,7 +10,7 @@ const SVG_NS='http://www.w3.org/2000/svg';
 const cache=new Map();
 const labels={
 title:['Промене стила кроз дело','Promene stila kroz delo','Rolling Delta'],
-intro:['Берозова делта мери одступање прозора од изабраног референтног профила, на истој листи најчешћих речи и истом стандарду као мрежа.','Berouzova delta meri odstupanje prozora od izabranog referentnog profila, na istoj listi najčešćih reči i istom standardu kao mreža.','Burrows’s Delta measures each window’s departure from the chosen reference profile, using the same frequent words and standardisation as the network.'],
+intro:['Бароузова делта мери одступање прозора од изабраног референтног профила, на истој листи најчешћих речи и истом стандарду као мрежа.','Burrowsova delta meri odstupanje prozora od izabranog referentnog profila, na istoj listi najčešćih reči i istom standardu kao mreža.','Burrows’s Delta measures each window’s departure from the chosen reference profile, using the same frequent words and standardisation as the network.'],
 window:['Дужина прозора (речи)','Dužina prozora (reči)','Window length (words)'],
 step:['Корак (речи)','Korak (reči)','Step (words)'],
 reference:['Референтни профил','Referentni profil','Reference profile'],
@@ -27,6 +27,7 @@ few:['За криву су неопходна најмање два потпун
 veryShort:['Дело је прекратко за најмањи дозвољени прозор. Делта није израчуната.','Delo je prekratko za najmanji dozvoljeni prozor. Delta nije izračunata.','The work is too short for the minimum permitted window. Delta is not computed.'],
 eligible:['речи у аналитичком слоју','reči u analitičkom sloju','eligible words'],
 windows:['потпуни прозори','potpuni prozori','complete windows'],
+windowOne:['потпун прозор','potpun prozor','complete window'],windowFew:['потпуна прозора','potpuna prozora','complete windows'],windowMany:['потпуних прозора','potpunih prozora','complete windows'],
 tail:['речи иза последњег прозора','reči iza poslednjeg prozora','words after the last complete window'],
 axisX:['Положај у делу (%)','Položaj u delu (%)','Position in work (%)'],
 axisY:['Делта (удаљеност)','Delta (udaljenost)','Delta (distance)'],
@@ -255,7 +256,7 @@ async function mount(container,options={}){
      if(!integer(w)||w<500||!integer(s)||s<100){status.textContent=label('invalid');return}
      vals=rolling(codes,w,s,model.mu,model.sd,re);
      if(vals.length<2){status.textContent=fmt(n)+' '+label('eligible')+'. '+label('few');return}
-     status.textContent=fmt(n)+' '+label('eligible')+' · '+fmt(vals.length)+' '+label('windows')+' · '+fmt(n-vals.at(-1).end)+' '+label('tail');
+     status.textContent=fmt(n)+' '+label('eligible')+' · '+fmt(vals.length)+' '+label(vals.length%10===1&&vals.length%100!==11?'windowOne':[2,3,4].includes(vals.length%10)&&![12,13,14].includes(vals.length%100)?'windowFew':'windowMany')+' · '+fmt(n-vals.at(-1).end)+' '+label('tail');
      const c=svgChart(vals,n,lang,select,chart.clientWidth);chart.append(c.svg);pointNodes=c.points;
      const a=txt('button','←',{type:'button','data-previous':'1','aria-label':label('previous')}),b=txt('button','→',{type:'button','data-next':'1','aria-label':label('next')});
      const slider=h('input',{type:'range',min:0,max:vals.length-1,value:0,'aria-label':label('position')});
