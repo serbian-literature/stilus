@@ -1,0 +1,61 @@
+name: Assemble verified Stilus release
+on:
+  push:
+    branches:
+      - stilus-v21-transport-20261226
+    paths:
+      - '.transport/ready.json'
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reconstruct public release atop exact main parent
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          python - <<'PY'
+          import json, pathlib, os, hashlib, subprocess, tarfile, io
+          source=pathlib.Path.cwd()/'.transport'
+          ready=json.loads((source/'ready.json').read_text())
+          base=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip()
+          assert base==ready['base'], 'Main changed; do not publish stale release'
+          target=pathlib.Path(os.environ['RUNNER_TEMP'])/'stilus-prepared'
+          subprocess.check_call(['git','worktree','add','--detach',str(target),base])
+          chunks=sorted(source.glob('archive-*.part'))
+          assert len(chunks)==len(ready['chunks'])
+          blob=bytearray()
+          for f,expected in zip(chunks,ready['chunks']):
+              b=f.read_bytes(); assert f.name==expected['name']; assert hashlib.sha256(b).hexdigest()==expected['sha256'];blob.extend(b)
+          assert hashlib.sha256(blob).hexdigest()==ready['archive_sha256']
+          allowed={r['path']:r for r in ready['files']}
+          assert len(allowed)==len(ready['files'])
+          seen=set()
+          with tarfile.open(fileobj=io.BytesIO(blob),mode='r:gz') as t:
+              for m in t:
+                  name=m.name
+                  assert m.isfile() and name in allowed and name not in seen
+                  assert not name.startswith('/') and '..' not in pathlib.PurePosixPath(name).parts
+                  assert not name.startswith('.github/') and name!='.git' and not name.startswith('.git/') and not name.startswith('.transport/')
+                  raw=t.extractfile(m).read();e=allowed[name]
+                  assert len(raw)==e['bytes'] and hashlib.sha256(raw).hexdigest()==e['sha256']
+                  out=target/name;out.parent.mkdir(parents=True,exist_ok=True)
+                  out.write_bytes(raw);seen.add(name)
+          assert seen==set(allowed)
+          subprocess.check_call(['git','-C',str(target),'add','--',*sorted(seen)])
+          subprocess.check_call(['git','-C',str(target),'config','user.name','github-actions[bot]'])
+          subprocess.check_call(['git','-C',str(target),'config','user.email','41898282+github-actions[bot]@users.noreply.github.com'])
+          subprocess.check_call(['git','-C',str(target),'commit','-m','Publish verified Stilus 2.1 analytical release (200 works)'])
+          head=subprocess.check_output(['git','-C',str(target),'rev-parse','HEAD'],text=True).strip()
+          assert subprocess.check_output(['git','-C',str(target),'rev-parse','HEAD^'],text=True).strip()==base
+          for name,e in allowed.items():
+              assert hashlib.sha256((target/name).read_bytes()).hexdigest()==e['sha256']
+          subprocess.check_call(['git','-C',str(target),'push','origin','HEAD:refs/heads/stilus-v21-prepared-20261226'])
+          print('Prepared commit:',head,'files:',len(seen),'base:',base)
+          PY
