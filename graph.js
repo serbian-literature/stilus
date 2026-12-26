@@ -39,6 +39,7 @@ class CanvasGraph{
  destroy(){this.observer?.disconnect();if(!this.observer)root.removeEventListener('resize',this.resize);for(const [type,fn,opt]of this.bound)this.canvas.removeEventListener(type,fn,opt);}
  setGraph(g){this.graph=g;this.layout=layout(g);this.selectedNode=null;this.selectedEdge=null;this.hover=null;this.reset();return this.layout.groups.map((name,i)=>({name,colour:COLORS[i%COLORS.length]}));}
  setSelection(nodeId=null,edgeId=null){this.selectedNode=nodeId;this.selectedEdge=edgeId;this.draw();}
+ centerOn(id){const n=this.layout?.map.get(id);if(!n)return;const z=this.fitScale()*this.zoom;this.panX=-(n.x-this.layout.W/2)*z;this.panY=-(n.y-this.layout.H/2)*z;this.setSelection(id,null)}
  reset(){this.zoom=1;this.panX=0;this.panY=0;this.draw();}
  fitScale(){return this.layout?Math.max(.01,Math.min(this.width/this.layout.W,this.height/this.layout.H)*.94):1;}
  transform(n){const z=this.fitScale()*this.zoom;return {x:this.width/2+(n.x-this.layout.W/2)*z+this.panX,y:this.height/2+(n.y-this.layout.H/2)*z+this.panY};}

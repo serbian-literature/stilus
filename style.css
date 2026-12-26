@@ -93,3 +93,8 @@ footer{background:#514631}
 .stilus-philology{margin:.8rem 0 1rem;text-align:left;max-width:100%}.stilus-philology-fallback:not(:has(.ph-summary)){display:flex;justify-content:space-between;align-items:center;gap:1rem}.stilus-philology-fallback>p:first-child{margin:.2rem 0}.stilus-dossier-link{text-align:right;margin:.35rem 0}.stilus-text-status{display:block;line-height:1.4;color:var(--muted,#645a49);font-size:.77rem;margin-top:.4rem}#stilus-version-check:empty{display:none}#stilus-version-check{overflow-wrap:anywhere}.stilus-philology .notice{padding:.6rem .8rem}@media(max-width:560px){.stilus-philology-fallback:not(:has(.ph-summary)){display:block}.stilus-philology-fallback>.btn{display:table;margin:.5rem 0 .5rem auto}}
 
 .stilus-philology-fallback:has(.ph-summary){display:block}.stilus-philology-fallback>.ph-summary{width:100%;min-width:0}
+
+.measure-card{padding:18px 0;border-bottom:1px solid var(--line,#d6cdb9);max-width:850px}.measure-card h2{font-size:22px;margin:0 0 6px}.measure-card p{line-height:1.65;margin:0}#measure-search{margin:15px 0;padding:10px;min-width:min(100%,360px)}
+#srk-detail:not(:empty){position:fixed;top:0;bottom:0;right:0;width:min(43vw,650px);z-index:110;overflow:auto;overscroll-behavior:contain;background:#fffdf8;box-shadow:-10px 0 28px #2b251d25;border-left:2px solid #9f7c24;padding:20px}
+#srk-detail:empty{display:none}#srk-detail .srk-bar{position:sticky;top:-20px;z-index:2;background:#fffdf8;padding-block:10px}
+@media(max-width:800px){#srk-detail:not(:empty){width:100%;height:78dvh;top:auto;border-top:3px solid #9f7c24;bottom:0}}
