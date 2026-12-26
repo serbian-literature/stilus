@@ -1,0 +1,348 @@
+{
+  "before": "stilus-proximity-2.0",
+  "after": "stilus-proximity-2.1-mark-aware",
+  "source_input_sha256": "f6b9d7710aeae9fc545e4b9ab6a182dd72822d455fc953840bbd0de1c3417764",
+  "word_delta": -26,
+  "eligible_delta": -10,
+  "changed_work_counts": [
+    {
+      "id": "SRP18751",
+      "word_delta": -9,
+      "eligible_delta": -3
+    },
+    {
+      "id": "SRP18930",
+      "word_delta": -4,
+      "eligible_delta": -1
+    },
+    {
+      "id": "SRP18963",
+      "word_delta": -1,
+      "eligible_delta": -1
+    },
+    {
+      "id": "SRP19000",
+      "word_delta": -2,
+      "eligible_delta": -2
+    },
+    {
+      "id": "SRP19140",
+      "word_delta": -9,
+      "eligible_delta": -2
+    },
+    {
+      "id": "wiki-lazarevic-ab7e48138552",
+      "word_delta": -1,
+      "eligible_delta": -1
+    }
+  ],
+  "comparison": {
+    "combined": {
+      "pairs": 19900,
+      "different_above_1e-12": 19900,
+      "changed_missing": 0,
+      "mean_absolute_change": 1.1405382027498284e-05,
+      "max_absolute_change": 0.0016545962511398393,
+      "largest": [
+        [
+          0.0016545962511398393,
+          "SRP18751",
+          "SRP18780"
+        ],
+        [
+          0.0015348148892661007,
+          "SRP18751",
+          "matavulj-528226248"
+        ],
+        [
+          0.0015050202055963968,
+          "SRP18751",
+          "wiki-glisic-b1b6a0b489dd"
+        ],
+        [
+          0.0014742971827151896,
+          "SRP18620",
+          "SRP18751"
+        ],
+        [
+          0.0014389876615734654,
+          "SRP18751",
+          "wiki-cipiko-a0f40f0781a8"
+        ]
+      ]
+    },
+    "combined_no_vocabulary": {
+      "pairs": 19900,
+      "different_above_1e-12": 19900,
+      "changed_missing": 0,
+      "mean_absolute_change": 2.7350361488662503e-06,
+      "max_absolute_change": 0.0018961140925172204,
+      "largest": [
+        [
+          0.0018961140925172204,
+          "SRP18751",
+          "wiki-cipiko-a0f40f0781a8"
+        ],
+        [
+          0.0012262383206890215,
+          "SRP18751",
+          "matavulj-528226247"
+        ],
+        [
+          0.0008367011494185839,
+          "SRP18751",
+          "matavulj-528226245"
+        ],
+        [
+          0.0007997684389667858,
+          "SRP18751",
+          "matavulj-528226242"
+        ],
+        [
+          0.0006927471135146357,
+          "SRP18751",
+          "wiki-domanovic-9d13f41ad9d6"
+        ]
+      ]
+    },
+    "vocabulary": {
+      "pairs": 19900,
+      "different_above_1e-12": 19900,
+      "changed_missing": 0,
+      "mean_absolute_change": 3.110850807419657e-05,
+      "max_absolute_change": 0.004436735187234864,
+      "largest": [
+        [
+          0.004436735187234864,
+          "SRP18751",
+          "SRP18780"
+        ],
+        [
+          0.004051352387901108,
+          "SRP18751",
+          "wiki-glisic-b1b6a0b489dd"
+        ],
+        [
+          0.003995326813238886,
+          "SRP18620",
+          "SRP18751"
+        ],
+        [
+          0.0038412942361555347,
+          "SRP18751",
+          "matavulj-528226248"
+        ],
+        [
+          0.0036697881733491755,
+          "SRP18963",
+          "SRP18691"
+        ]
+      ]
+    },
+    "burrows_delta": {
+      "pairs": 19900,
+      "different_above_1e-12": 19900,
+      "changed_missing": 0,
+      "mean_absolute_change": 6.141724207331887e-05,
+      "max_absolute_change": 0.004442077020185953,
+      "largest": [
+        [
+          0.004442077020185953,
+          "SRP18751",
+          "wiki-lazarevic-ab7e48138552"
+        ],
+        [
+          0.0033816083149402765,
+          "SRP18751",
+          "SRP19140"
+        ],
+        [
+          0.0032882321513481028,
+          "SRP18751",
+          "wiki-glisic-d3347dbf3856"
+        ],
+        [
+          0.0032826558148708607,
+          "SRP18751",
+          "SRP19030"
+        ],
+        [
+          0.0032708152958522696,
+          "SRP18751",
+          "wiki-glisic-d5af04008083"
+        ]
+      ]
+    },
+    "phrases": {
+      "pairs": 19900,
+      "different_above_1e-12": 594,
+      "changed_missing": 0,
+      "mean_absolute_change": 4.541364159269561e-06,
+      "max_absolute_change": 0.0049994182175365776,
+      "largest": [
+        [
+          0.0049994182175365776,
+          "SRP18751",
+          "wiki-cipiko-a0f40f0781a8"
+        ],
+        [
+          0.0028826179946789265,
+          "SRP18751",
+          "matavulj-528226247"
+        ],
+        [
+          0.001917849396773863,
+          "SRP18751",
+          "matavulj-528226245"
+        ],
+        [
+          0.00169915435957535,
+          "SRP18751",
+          "matavulj-528226242"
+        ],
+        [
+          0.001617279974501784,
+          "SRP18751",
+          "wiki-domanovic-9d13f41ad9d6"
+        ]
+      ]
+    },
+    "sentences": {
+      "pairs": 19900,
+      "different_above_1e-12": 397,
+      "changed_missing": 0,
+      "mean_absolute_change": 4.670607397289736e-06,
+      "max_absolute_change": 0.0008585204953819314,
+      "largest": [
+        [
+          0.0008585204953819314,
+          "SRP18751",
+          "wiki-glisic-2782bbd5557d"
+        ],
+        [
+          0.0007790525695479111,
+          "SRP18751",
+          "wiki-corovic-3af61298b0f4"
+        ],
+        [
+          0.0006863137693305932,
+          "SRP18751",
+          "wiki-stankovic-49b09a1892bd"
+        ],
+        [
+          0.0006798377083976348,
+          "SRP18751",
+          "wiki-kocic-80323bf0ad0d"
+        ],
+        [
+          0.0006749482847182575,
+          "SRP18751",
+          "wiki-glisic-d3347dbf3856"
+        ]
+      ]
+    },
+    "dialogue": {
+      "pairs": 19900,
+      "different_above_1e-12": 1179,
+      "changed_missing": 0,
+      "mean_absolute_change": 2.384174925886717e-06,
+      "max_absolute_change": 0.00010726848143338685,
+      "largest": [
+        [
+          0.00010726848143338685,
+          "wiki-stankovic-49b09a1892bd",
+          "wiki-lazarevic-ab7e48138552"
+        ],
+        [
+          0.00010726848143338685,
+          "wiki-lazarevic-ab7e48138552",
+          "wiki-stankovic-eb2e61937510"
+        ],
+        [
+          0.00010726848143338685,
+          "wiki-lazarevic-ab7e48138552",
+          "wiki-stankovic-58ec1b9f8e1a"
+        ],
+        [
+          0.00010726848143338685,
+          "wiki-lazarevic-ab7e48138552",
+          "wiki-stankovic-32abcbfc432f"
+        ],
+        [
+          0.00010726848143338685,
+          "wiki-lazarevic-ab7e48138552",
+          "wiki-lazarevic-db6f0ed82bb4"
+        ]
+      ]
+    },
+    "punctuation": {
+      "pairs": 19900,
+      "different_above_1e-12": 19900,
+      "changed_missing": 0,
+      "mean_absolute_change": 1.3788325344495124e-06,
+      "max_absolute_change": 0.00013035707075925718,
+      "largest": [
+        [
+          0.00013035707075925718,
+          "SRP18631",
+          "SRP18751"
+        ],
+        [
+          0.0001212201620858222,
+          "SRP18751",
+          "SRP1902b"
+        ],
+        [
+          0.00011671572665861163,
+          "SRP18751",
+          "SRP1906b"
+        ],
+        [
+          0.00011159841040614404,
+          "SRP18751",
+          "SRP19131"
+        ],
+        [
+          0.00010967888090751554,
+          "SRP18751",
+          "SRP18964"
+        ]
+      ]
+    },
+    "characters": {
+      "pairs": 19900,
+      "different_above_1e-12": 1372,
+      "changed_missing": 0,
+      "mean_absolute_change": 9.365615438115474e-07,
+      "max_absolute_change": 0.00010363801845902909,
+      "largest": [
+        [
+          0.00010363801845902909,
+          "SRP18751",
+          "SRP1908a"
+        ],
+        [
+          9.507252372153996e-05,
+          "SRP18751",
+          "SRP1903c"
+        ],
+        [
+          8.830160173811663e-05,
+          "SRP18751",
+          "SRP1909a"
+        ],
+        [
+          8.500355400808957e-05,
+          "SRP18751",
+          "SRP1907d"
+        ],
+        [
+          8.497969991128063e-05,
+          "SRP18751",
+          "SRP1893d"
+        ]
+      ]
+    }
+  },
+  "note": "V2.1 changed only tokenizer mark handling, corrected absent njutn exception; candidate caching/union projections are exact equivalent algorithms. Features can change in full-corpus MFW fit, so score changes can propagate beyond marked works."
+}

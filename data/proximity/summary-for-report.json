@@ -1,0 +1,993 @@
+{
+  "version": "stilus-proximity-2.1-mark-aware",
+  "works": 200,
+  "authors": 59,
+  "source_words": 4656280,
+  "eligible_analytical_words": 4261622,
+  "excluded_single_letter_tokens": 394658,
+  "low_confidence_works": 73,
+  "bootstrap": 24,
+  "source_input_sha256": "f6b9d7710aeae9fc545e4b9ab6a182dd72822d455fc953840bbd0de1c3417764",
+  "filtered": {
+    "vocabulary": {
+      "eligible": 171,
+      "strict_hits": 147,
+      "any_hits": 147,
+      "tied_nearest": 0,
+      "fractional_hits": 147.0,
+      "rate": 0.8596491228070176,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "phrases": {
+      "eligible": 171,
+      "strict_hits": 80,
+      "any_hits": 80,
+      "tied_nearest": 0,
+      "fractional_hits": 80.0,
+      "rate": 0.4678362573099415,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "sentences": {
+      "eligible": 171,
+      "strict_hits": 19,
+      "any_hits": 19,
+      "tied_nearest": 0,
+      "fractional_hits": 19.0,
+      "rate": 0.1111111111111111,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "dialogue": {
+      "eligible": 171,
+      "strict_hits": 10,
+      "any_hits": 10,
+      "tied_nearest": 0,
+      "fractional_hits": 10.0,
+      "rate": 0.05847953216374269,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "punctuation": {
+      "eligible": 171,
+      "strict_hits": 62,
+      "any_hits": 62,
+      "tied_nearest": 0,
+      "fractional_hits": 62.0,
+      "rate": 0.36257309941520466,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "characters": {
+      "eligible": 171,
+      "strict_hits": 96,
+      "any_hits": 96,
+      "tied_nearest": 0,
+      "fractional_hits": 96.0,
+      "rate": 0.5614035087719298,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "combined": {
+      "eligible": 171,
+      "strict_hits": 131,
+      "any_hits": 131,
+      "tied_nearest": 0,
+      "fractional_hits": 131.0,
+      "rate": 0.7660818713450293,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "combined_no_vocabulary": {
+      "eligible": 171,
+      "strict_hits": 94,
+      "any_hits": 94,
+      "tied_nearest": 0,
+      "fractional_hits": 94.0,
+      "rate": 0.5497076023391813,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "burrows_delta": {
+      "eligible": 171,
+      "strict_hits": 120,
+      "any_hits": 120,
+      "tied_nearest": 0,
+      "fractional_hits": 120.0,
+      "rate": 0.7017543859649122,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    }
+  },
+  "unfiltered": {
+    "vocabulary": {
+      "eligible": 171,
+      "strict_hits": 148,
+      "any_hits": 148,
+      "tied_nearest": 0,
+      "fractional_hits": 148.0,
+      "rate": 0.8654970760233918,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "phrases": {
+      "eligible": 171,
+      "strict_hits": 90,
+      "any_hits": 90,
+      "tied_nearest": 0,
+      "fractional_hits": 90.0,
+      "rate": 0.5263157894736842,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "sentences": {
+      "eligible": 171,
+      "strict_hits": 15,
+      "any_hits": 15,
+      "tied_nearest": 0,
+      "fractional_hits": 15.0,
+      "rate": 0.08771929824561403,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "dialogue": {
+      "eligible": 171,
+      "strict_hits": 11,
+      "any_hits": 11,
+      "tied_nearest": 0,
+      "fractional_hits": 11.0,
+      "rate": 0.06432748538011696,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "punctuation": {
+      "eligible": 171,
+      "strict_hits": 64,
+      "any_hits": 64,
+      "tied_nearest": 0,
+      "fractional_hits": 64.0,
+      "rate": 0.3742690058479532,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "characters": {
+      "eligible": 171,
+      "strict_hits": 97,
+      "any_hits": 97,
+      "tied_nearest": 0,
+      "fractional_hits": 97.0,
+      "rate": 0.5672514619883041,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "combined": {
+      "eligible": 171,
+      "strict_hits": 132,
+      "any_hits": 132,
+      "tied_nearest": 0,
+      "fractional_hits": 132.0,
+      "rate": 0.7719298245614035,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "combined_no_vocabulary": {
+      "eligible": 171,
+      "strict_hits": 94,
+      "any_hits": 94,
+      "tied_nearest": 0,
+      "fractional_hits": 94.0,
+      "rate": 0.5497076023391813,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    },
+    "burrows_delta": {
+      "eligible": 171,
+      "strict_hits": 121,
+      "any_hits": 121,
+      "tied_nearest": 0,
+      "fractional_hits": 121.0,
+      "rate": 0.7076023391812866,
+      "chance_mean": 0.04084751241588056,
+      "status": "exploratory"
+    }
+  },
+  "high_confidence": {
+    "works": 127,
+    "excluded": 73,
+    "candidate_projection": {
+      "vocabulary": {
+        "eligible": 98,
+        "strict_hits": 86,
+        "any_hits": 86,
+        "tied_nearest": 0,
+        "fractional_hits": 86.0,
+        "rate": 0.8775510204081632,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "phrases": {
+        "eligible": 98,
+        "strict_hits": 56,
+        "any_hits": 56,
+        "tied_nearest": 0,
+        "fractional_hits": 56.0,
+        "rate": 0.5714285714285714,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "sentences": {
+        "eligible": 98,
+        "strict_hits": 10,
+        "any_hits": 10,
+        "tied_nearest": 0,
+        "fractional_hits": 10.0,
+        "rate": 0.10204081632653061,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "dialogue": {
+        "eligible": 98,
+        "strict_hits": 4,
+        "any_hits": 4,
+        "tied_nearest": 0,
+        "fractional_hits": 4.0,
+        "rate": 0.04081632653061224,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "punctuation": {
+        "eligible": 98,
+        "strict_hits": 44,
+        "any_hits": 44,
+        "tied_nearest": 0,
+        "fractional_hits": 44.0,
+        "rate": 0.4489795918367347,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "characters": {
+        "eligible": 98,
+        "strict_hits": 59,
+        "any_hits": 59,
+        "tied_nearest": 0,
+        "fractional_hits": 59.0,
+        "rate": 0.6020408163265306,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "combined": {
+        "eligible": 98,
+        "strict_hits": 81,
+        "any_hits": 81,
+        "tied_nearest": 0,
+        "fractional_hits": 81.0,
+        "rate": 0.826530612244898,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "combined_no_vocabulary": {
+        "eligible": 98,
+        "strict_hits": 61,
+        "any_hits": 61,
+        "tied_nearest": 0,
+        "fractional_hits": 61.0,
+        "rate": 0.6224489795918368,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "burrows_delta": {
+        "eligible": 98,
+        "strict_hits": 76,
+        "any_hits": 76,
+        "tied_nearest": 0,
+        "fractional_hits": 76.0,
+        "rate": 0.7755102040816326,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      }
+    },
+    "fixed_feature_refit": {
+      "vocabulary": {
+        "eligible": 98,
+        "strict_hits": 86,
+        "any_hits": 86,
+        "tied_nearest": 0,
+        "fractional_hits": 86.0,
+        "rate": 0.8775510204081632,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "phrases": {
+        "eligible": 98,
+        "strict_hits": 55,
+        "any_hits": 55,
+        "tied_nearest": 0,
+        "fractional_hits": 55.0,
+        "rate": 0.5612244897959183,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "sentences": {
+        "eligible": 98,
+        "strict_hits": 10,
+        "any_hits": 10,
+        "tied_nearest": 0,
+        "fractional_hits": 10.0,
+        "rate": 0.10204081632653061,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "dialogue": {
+        "eligible": 98,
+        "strict_hits": 4,
+        "any_hits": 4,
+        "tied_nearest": 0,
+        "fractional_hits": 4.0,
+        "rate": 0.04081632653061224,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "punctuation": {
+        "eligible": 98,
+        "strict_hits": 42,
+        "any_hits": 42,
+        "tied_nearest": 0,
+        "fractional_hits": 42.0,
+        "rate": 0.42857142857142855,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "characters": {
+        "eligible": 98,
+        "strict_hits": 59,
+        "any_hits": 59,
+        "tied_nearest": 0,
+        "fractional_hits": 59.0,
+        "rate": 0.6020408163265306,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "combined": {
+        "eligible": 98,
+        "strict_hits": 82,
+        "any_hits": 82,
+        "tied_nearest": 0,
+        "fractional_hits": 82.0,
+        "rate": 0.8367346938775511,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "combined_no_vocabulary": {
+        "eligible": 98,
+        "strict_hits": 61,
+        "any_hits": 61,
+        "tied_nearest": 0,
+        "fractional_hits": 61.0,
+        "rate": 0.6224489795918368,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "burrows_delta": {
+        "eligible": 98,
+        "strict_hits": 77,
+        "any_hits": 77,
+        "tied_nearest": 0,
+        "fractional_hits": 77.0,
+        "rate": 0.7857142857142857,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      }
+    },
+    "reselected_feature_refit": {
+      "vocabulary": {
+        "eligible": 98,
+        "strict_hits": 87,
+        "any_hits": 87,
+        "tied_nearest": 0,
+        "fractional_hits": 87.0,
+        "rate": 0.8877551020408163,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "phrases": {
+        "eligible": 98,
+        "strict_hits": 57,
+        "any_hits": 57,
+        "tied_nearest": 0,
+        "fractional_hits": 57.0,
+        "rate": 0.5816326530612245,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "sentences": {
+        "eligible": 98,
+        "strict_hits": 10,
+        "any_hits": 10,
+        "tied_nearest": 0,
+        "fractional_hits": 10.0,
+        "rate": 0.10204081632653061,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "dialogue": {
+        "eligible": 98,
+        "strict_hits": 4,
+        "any_hits": 4,
+        "tied_nearest": 0,
+        "fractional_hits": 4.0,
+        "rate": 0.04081632653061224,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "punctuation": {
+        "eligible": 98,
+        "strict_hits": 42,
+        "any_hits": 42,
+        "tied_nearest": 0,
+        "fractional_hits": 42.0,
+        "rate": 0.42857142857142855,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "characters": {
+        "eligible": 98,
+        "strict_hits": 59,
+        "any_hits": 59,
+        "tied_nearest": 0,
+        "fractional_hits": 59.0,
+        "rate": 0.6020408163265306,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "combined": {
+        "eligible": 98,
+        "strict_hits": 82,
+        "any_hits": 82,
+        "tied_nearest": 0,
+        "fractional_hits": 82.0,
+        "rate": 0.8367346938775511,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "combined_no_vocabulary": {
+        "eligible": 98,
+        "strict_hits": 61,
+        "any_hits": 61,
+        "tied_nearest": 0,
+        "fractional_hits": 61.0,
+        "rate": 0.6224489795918368,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      },
+      "burrows_delta": {
+        "eligible": 98,
+        "strict_hits": 76,
+        "any_hits": 76,
+        "tied_nearest": 0,
+        "fractional_hits": 76.0,
+        "rate": 0.7755102040816326,
+        "chance_mean": 0.03368966634272757,
+        "status": "exploratory"
+      }
+    }
+  },
+  "holdout": {
+    "dev": 151,
+    "final": 49,
+    "no_overlap": true,
+    "validation": {
+      "vocabulary": {
+        "eligible": 49,
+        "strict_hits": 44,
+        "any_hits": 44,
+        "tied_nearest": 0,
+        "fractional_hits": 44.0,
+        "rate": 0.8979591836734694,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "phrases": {
+        "eligible": 49,
+        "strict_hits": 20,
+        "any_hits": 20,
+        "tied_nearest": 0,
+        "fractional_hits": 20.0,
+        "rate": 0.40816326530612246,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "sentences": {
+        "eligible": 49,
+        "strict_hits": 3,
+        "any_hits": 3,
+        "tied_nearest": 0,
+        "fractional_hits": 3.0,
+        "rate": 0.061224489795918366,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "dialogue": {
+        "eligible": 49,
+        "strict_hits": 2,
+        "any_hits": 2,
+        "tied_nearest": 0,
+        "fractional_hits": 2.0,
+        "rate": 0.04081632653061224,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "punctuation": {
+        "eligible": 49,
+        "strict_hits": 19,
+        "any_hits": 19,
+        "tied_nearest": 0,
+        "fractional_hits": 19.0,
+        "rate": 0.3877551020408163,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "characters": {
+        "eligible": 49,
+        "strict_hits": 34,
+        "any_hits": 34,
+        "tied_nearest": 0,
+        "fractional_hits": 34.0,
+        "rate": 0.6938775510204082,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "combined": {
+        "eligible": 49,
+        "strict_hits": 38,
+        "any_hits": 38,
+        "tied_nearest": 0,
+        "fractional_hits": 38.0,
+        "rate": 0.7755102040816326,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "combined_no_vocabulary": {
+        "eligible": 49,
+        "strict_hits": 25,
+        "any_hits": 25,
+        "tied_nearest": 0,
+        "fractional_hits": 25.0,
+        "rate": 0.5102040816326531,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      },
+      "burrows_delta": {
+        "eligible": 49,
+        "strict_hits": 35,
+        "any_hits": 35,
+        "tied_nearest": 0,
+        "fractional_hits": 35.0,
+        "rate": 0.7142857142857143,
+        "chance_mean": 0.04108663332882822,
+        "status": "exploratory"
+      }
+    }
+  },
+  "one_letter_neighbor_comparison": {
+    "burrows_delta": {
+      "same_first_neighbor_sets": 165,
+      "works": 200,
+      "mean_top5_jaccard": 0.7910714285714284,
+      "pair_spearman": 0.9953832342983225
+    },
+    "characters": {
+      "same_first_neighbor_sets": 158,
+      "works": 200,
+      "mean_top5_jaccard": 0.6982738095238097,
+      "pair_spearman": 0.9808783377618221
+    },
+    "combined": {
+      "same_first_neighbor_sets": 178,
+      "works": 200,
+      "mean_top5_jaccard": 0.8291071428571428,
+      "pair_spearman": 0.9912520755005952
+    },
+    "combined_no_vocabulary": {
+      "same_first_neighbor_sets": 170,
+      "works": 200,
+      "mean_top5_jaccard": 0.8088095238095238,
+      "pair_spearman": 0.9903355998430674
+    },
+    "dialogue": {
+      "same_first_neighbor_sets": 60,
+      "works": 200,
+      "mean_top5_jaccard": 0.6519841269841271,
+      "pair_spearman": 0.999229250081201
+    },
+    "phrases": {
+      "same_first_neighbor_sets": 136,
+      "works": 200,
+      "mean_top5_jaccard": 0.6409722222222223,
+      "pair_spearman": 0.9795146487976791
+    },
+    "punctuation": {
+      "same_first_neighbor_sets": 197,
+      "works": 200,
+      "mean_top5_jaccard": 0.975,
+      "pair_spearman": 0.9999164165965475
+    },
+    "sentences": {
+      "same_first_neighbor_sets": 89,
+      "works": 200,
+      "mean_top5_jaccard": 0.5008928571428571,
+      "pair_spearman": 0.9807740505366919
+    },
+    "vocabulary": {
+      "same_first_neighbor_sets": 173,
+      "works": 200,
+      "mean_top5_jaccard": 0.8161904761904762,
+      "pair_spearman": 0.986122506225204
+    }
+  },
+  "traditional_vs_cosine": {
+    "mean_top5_jaccard": 0.37720238095238096,
+    "same_first_neighbor": 97
+  },
+  "clusters": [
+    {
+      "id": 1,
+      "size": 1,
+      "mean_pair_co_cluster": null
+    },
+    {
+      "id": 2,
+      "size": 1,
+      "mean_pair_co_cluster": null
+    },
+    {
+      "id": 3,
+      "size": 7,
+      "mean_pair_co_cluster": 0.6686507936507937
+    },
+    {
+      "id": 4,
+      "size": 84,
+      "mean_pair_co_cluster": 0.79343564735131
+    },
+    {
+      "id": 5,
+      "size": 59,
+      "mean_pair_co_cluster": 0.7523865186051042
+    },
+    {
+      "id": 6,
+      "size": 13,
+      "mean_pair_co_cluster": 0.6858974358974358
+    },
+    {
+      "id": 7,
+      "size": 5,
+      "mean_pair_co_cluster": 0.5249999999999999
+    },
+    {
+      "id": 8,
+      "size": 28,
+      "mean_pair_co_cluster": 0.4545855379188713
+    },
+    {
+      "id": 9,
+      "size": 1,
+      "mean_pair_co_cluster": null
+    },
+    {
+      "id": 10,
+      "size": 1,
+      "mean_pair_co_cluster": null
+    }
+  ],
+  "PCA_first_three_explained_variance_ratio": [
+    0.07743084602202892,
+    0.06258144144005831,
+    0.05004559235032939
+  ],
+  "exploratory_fit_note": "Original archive comparison combines source cleanup and method changes. Only V2 unfiltered vs filtered isolates one-letter treatment using same cleaned sources and identical algorithms apart from eligibility/feature sets.",
+  "audit_pair": {
+    "a": "SRP18520",
+    "b": "SRP18590",
+    "components": {
+      "vocabulary": 0.61849740320553,
+      "phrases": 0.7088789060299154,
+      "sentences": 0.8573452595523098,
+      "dialogue": 0.8888622174589573,
+      "punctuation": 0.5913637534623527,
+      "characters": 0.9661494766020092,
+      "combined": 0.6998863913275095,
+      "combined_no_vocabulary": 0.7437112310854984,
+      "burrows_delta": 0.8182217017823733
+    },
+    "recomputed_combined": 0.6998863913275095,
+    "recomputed_without_vocabulary": 0.7437112310854984,
+    "recomputed_delta": 0.8182217017823736,
+    "recomputed_cosine_similarity": 0.61849740320553
+  },
+  "source_hash_verified": true,
+  "independent_verification": {
+    "work_pair": true,
+    "author_pair": true,
+    "cluster_mean": true,
+    "all_work_pair_cells": 179100,
+    "status": "verified within absolute tolerance 1e-12; separate scalar formulas for sample work/author pair and group, full matrix serialization recomputation for all work cells"
+  },
+  "fixed_excerpt": {
+    "eligible": 198,
+    "excluded": 2,
+    "excerpt_tokens": 1000,
+    "draws": 12,
+    "groups": [
+      {
+        "id": 1,
+        "members": [
+          "SRP1907d"
+        ],
+        "mean_pair_co_cluster": null,
+        "pair_count": 0
+      },
+      {
+        "id": 2,
+        "members": [
+          "wiki-kocic-4b942a59d44e"
+        ],
+        "mean_pair_co_cluster": null,
+        "pair_count": 0
+      },
+      {
+        "id": 3,
+        "members": [
+          "SRP19011",
+          "SRP19063",
+          "SRP1892b",
+          "SRP1906e",
+          "SRP1909b",
+          "SRP1910d",
+          "SRP1911b"
+        ],
+        "mean_pair_co_cluster": 0.40476190476190477,
+        "pair_count": 21
+      },
+      {
+        "id": 4,
+        "members": [
+          "SRP18520",
+          "SRP18590",
+          "SRP18620",
+          "SRP18630",
+          "SRP18631",
+          "SRP18730",
+          "SRP18750",
+          "SRP18780",
+          "SRP18790",
+          "SRP18860",
+          "SRP18870",
+          "SRP18880",
+          "SRP18881",
+          "SRP18890",
+          "SRP18892",
+          "SRP18910",
+          "SRP18911",
+          "SRP18930",
+          "SRP18933",
+          "SRP18964",
+          "SRP18980",
+          "SRP18990",
+          "SRP19021",
+          "SRP19031",
+          "SRP19040",
+          "SRP19060",
+          "SRP19061",
+          "SRP19062",
+          "SRP19070",
+          "SRP19091",
+          "SRP19100",
+          "SRP19101",
+          "SRP19120",
+          "SRP19121",
+          "SRP19130",
+          "SRP19131",
+          "SRP19140",
+          "SRP19180",
+          "SRP18810",
+          "SRP18821",
+          "SRP18920",
+          "SRP19022",
+          "SRP19110",
+          "SRP18691",
+          "SRP18882",
+          "SRP18883",
+          "SRP18935",
+          "SRP18966",
+          "SRP19080",
+          "SRP19102",
+          "SRP19203",
+          "SRP18781",
+          "SRP18811",
+          "SRP18822",
+          "SRP19020",
+          "SRP1918a",
+          "SRP1897d",
+          "SRP1898c",
+          "SRP1900b",
+          "SRP1900c",
+          "SRP1901d",
+          "SRP1906b",
+          "SRP1906c",
+          "SRP1907c",
+          "SRP1908a",
+          "SRP1909a",
+          "wiki-domanovic-b444eae39236",
+          "wiki-domanovic-a5e463556258",
+          "wiki-domanovic-9ffa0263a889",
+          "wiki-domanovic-3130aa814e8b",
+          "wiki-domanovic-4f0a0157ebdd",
+          "wiki-domanovic-914d0eed5a39",
+          "wiki-cipiko-e108a0dcdbbc",
+          "wiki-stankovic-58ec1b9f8e1a",
+          "wiki-domanovic-2dd0b010adad",
+          "wiki-glisic-08e28f5e9ea6",
+          "wiki-domanovic-40cfe4a7884c",
+          "wiki-domanovic-52d799b31bf9",
+          "wiki-domanovic-9d13f41ad9d6",
+          "wiki-domanovic-77a05cd515c1",
+          "wiki-domanovic-f9b979e3135e",
+          "wiki-domanovic-edf18471d7d6"
+        ],
+        "mean_pair_co_cluster": 0.2911522633744856,
+        "pair_count": 3321
+      },
+      {
+        "id": 5,
+        "members": [
+          "SRP18740",
+          "SRP18751",
+          "SRP18760",
+          "SRP18800",
+          "SRP18871",
+          "SRP18922",
+          "SRP18932",
+          "SRP18934",
+          "SRP18940",
+          "SRP18941",
+          "SRP18950",
+          "SRP18963",
+          "SRP18965",
+          "SRP18971",
+          "SRP18993",
+          "SRP19000",
+          "SRP19012",
+          "SRP19030",
+          "SRP19071",
+          "SRP18960",
+          "SRP18680",
+          "SRP18741",
+          "SRP18793",
+          "SRP18801",
+          "SRP18931",
+          "SRP1903c",
+          "SRP1906d",
+          "wiki-glisic-21b7d32ee450",
+          "matavulj-528226248",
+          "wiki-glisic-d3347dbf3856",
+          "matavulj-528226240",
+          "matavulj-528226245",
+          "wiki-lazarevic-103bd2c3ce19",
+          "wiki-glisic-9269c03baafa",
+          "matavulj-528226250",
+          "wiki-lazarevic-ab7e48138552",
+          "wiki-glisic-cdaff4cb381c",
+          "matavulj-528226242",
+          "wiki-lazarevic-082af1f37de4",
+          "wiki-glisic-b1b6a0b489dd",
+          "matavulj-528226246",
+          "wiki-lazarevic-a88231af6afd",
+          "matavulj-528226268",
+          "wiki-lazarevic-db6f0ed82bb4",
+          "wiki-glisic-2782bbd5557d",
+          "matavulj-528226247",
+          "wiki-domanovic-b9940ad722db",
+          "wiki-glisic-50a19128aabf",
+          "wiki-lazarevic-cb1f59eba808",
+          "matavulj-528226265",
+          "wiki-glisic-6891af866de8",
+          "matavulj-528226261",
+          "wiki-glisic-f8e3d0d36697",
+          "matavulj-528226244",
+          "wiki-glisic-d5af04008083",
+          "matavulj-528226256",
+          "wiki-domanovic-bf2da771f44a",
+          "matavulj-528226241",
+          "matavulj-528226267"
+        ],
+        "mean_pair_co_cluster": 0.2647087473212546,
+        "pair_count": 1711
+      },
+      {
+        "id": 6,
+        "members": [
+          "SRP1893b",
+          "SRP1893c",
+          "SRP1893d",
+          "SRP1894b",
+          "SRP1902a",
+          "SRP1902b",
+          "SRP1903b",
+          "SRP1903d",
+          "SRP1904b",
+          "wiki-kocic-f1506027a458",
+          "wiki-kocic-081cb677000d",
+          "wiki-kocic-80323bf0ad0d",
+          "wiki-kocic-afff96235d62"
+        ],
+        "mean_pair_co_cluster": 0.6891025641025641,
+        "pair_count": 78
+      },
+      {
+        "id": 7,
+        "members": [
+          "SRP18991",
+          "wiki-stankovic-49b09a1892bd",
+          "wiki-stankovic-e8b13ecef65c",
+          "wiki-stankovic-32abcbfc432f",
+          "wiki-stankovic-eb2e61937510"
+        ],
+        "mean_pair_co_cluster": 0.4,
+        "pair_count": 10
+      },
+      {
+        "id": 8,
+        "members": [
+          "SRP19041",
+          "SRP19051",
+          "SRP19090",
+          "SRP19132",
+          "SRP19192",
+          "SRP19191",
+          "SRP1898e",
+          "SRP1898f",
+          "SRP1898g",
+          "SRP1913b",
+          "wiki-cipiko-bd864eaacacb",
+          "wiki-cipiko-b27bb5108358",
+          "wiki-cipiko-d9da78c45f3e",
+          "wiki-cipiko-93d306b66107",
+          "wiki-cipiko-6bf180ea90d8",
+          "wiki-corovic-3af61298b0f4",
+          "wiki-cipiko-3623c9c8a2d4",
+          "wiki-corovic-a55036ce7f8c",
+          "wiki-cipiko-42c90a12caf6",
+          "wiki-corovic-0ca80f375132",
+          "wiki-cipiko-a0f40f0781a8",
+          "wiki-corovic-7c0f6becb878",
+          "wiki-cipiko-2e549f8545eb",
+          "wiki-corovic-6311a7641a38",
+          "wiki-cipiko-e30183913031",
+          "wiki-corovic-98b5b5a78416",
+          "wiki-cipiko-c9117d33c06f",
+          "wiki-corovic-ea698e5be431"
+        ],
+        "mean_pair_co_cluster": 0.28328924162257496,
+        "pair_count": 378
+      },
+      {
+        "id": 9,
+        "members": [
+          "SRP1908b"
+        ],
+        "mean_pair_co_cluster": null,
+        "pair_count": 0
+      },
+      {
+        "id": 10,
+        "members": [
+          "SRP1901e"
+        ],
+        "mean_pair_co_cluster": null,
+        "pair_count": 0
+      }
+    ]
+  }
+}

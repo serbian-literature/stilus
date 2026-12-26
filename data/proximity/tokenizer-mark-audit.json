@@ -1,0 +1,489 @@
+{
+  "status": "V2.0 known limitation independently quantified; V2.1 mark-aware tested, no V2.1 corpus matrix yet",
+  "works_with_combining_marks": 8,
+  "mark_count": 130,
+  "word_count_delta": -26,
+  "eligible_count_delta": -10,
+  "works": [
+    {
+      "id": "SRP18751",
+      "title": "Глава шећера",
+      "marks": {
+        "U+0313": 31
+      },
+      "mark_count": 31,
+      "v20_words": 11057,
+      "v21_words": 11048,
+      "v20_eligible": 10228,
+      "v21_eligible": 10225,
+      "changed_canonical_counts": 23,
+      "example_old_forms": [
+        [
+          "јес",
+          15
+        ],
+        [
+          "ш",
+          4
+        ],
+        [
+          "ви",
+          4
+        ],
+        [
+          "л",
+          4
+        ],
+        [
+          "те",
+          3
+        ],
+        [
+          "ал",
+          2
+        ],
+        [
+          "мо",
+          2
+        ],
+        [
+          "о",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "јес̓",
+          15
+        ],
+        [
+          "л̓",
+          4
+        ],
+        [
+          "ви̓те",
+          2
+        ],
+        [
+          "ал̓",
+          2
+        ],
+        [
+          "мо̓ш",
+          2
+        ],
+        [
+          "ви̓ш",
+          2
+        ],
+        [
+          "хајд̓",
+          1
+        ],
+        [
+          "помог̓о",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SRP18930",
+      "title": "Прве жртве: приповетка из српске прошлости",
+      "marks": {
+        "U+0311": 10,
+        "U+0301": 1
+      },
+      "mark_count": 11,
+      "v20_words": 36604,
+      "v21_words": 36600,
+      "v20_eligible": 33436,
+      "v21_eligible": 33435,
+      "changed_canonical_counts": 20,
+      "example_old_forms": [
+        [
+          "са",
+          3
+        ],
+        [
+          "м",
+          3
+        ],
+        [
+          "пресвиско",
+          1
+        ],
+        [
+          "спасо",
+          1
+        ],
+        [
+          "диго",
+          1
+        ],
+        [
+          "бо",
+          1
+        ],
+        [
+          "ре",
+          1
+        ],
+        [
+          "свико",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "са̑м",
+          3
+        ],
+        [
+          "пресвиско̑",
+          1
+        ],
+        [
+          "спасо̑",
+          1
+        ],
+        [
+          "диго̑",
+          1
+        ],
+        [
+          "бо́ре",
+          1
+        ],
+        [
+          "свико̑",
+          1
+        ],
+        [
+          "прекино̑",
+          1
+        ],
+        [
+          "дошо̑",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SRP18963",
+      "title": "Хајдук Станко : историјски роман",
+      "marks": {
+        "U+0313": 62
+      },
+      "mark_count": 62,
+      "v20_words": 93428,
+      "v21_words": 93427,
+      "v20_eligible": 86860,
+      "v21_eligible": 86859,
+      "changed_canonical_counts": 31,
+      "example_old_forms": [
+        [
+          "л",
+          28
+        ],
+        [
+          "ал",
+          14
+        ],
+        [
+          "хајд",
+          5
+        ],
+        [
+          "им",
+          2
+        ],
+        [
+          "нек",
+          2
+        ],
+        [
+          "ка",
+          2
+        ],
+        [
+          "ни",
+          1
+        ],
+        [
+          "ма",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "л̓",
+          28
+        ],
+        [
+          "ал̓",
+          14
+        ],
+        [
+          "хајд̓",
+          5
+        ],
+        [
+          "им̓",
+          2
+        ],
+        [
+          "ка̓",
+          2
+        ],
+        [
+          "нек̓",
+          2
+        ],
+        [
+          "дед̓",
+          1
+        ],
+        [
+          "мати̓",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SRP19000",
+      "title": "Порушени идеали : роман",
+      "marks": {
+        "U+0311": 3,
+        "U+030F": 1,
+        "U+0301": 1
+      },
+      "mark_count": 5,
+      "v20_words": 57389,
+      "v21_words": 57387,
+      "v20_eligible": 52576,
+      "v21_eligible": 52574,
+      "changed_canonical_counts": 12,
+      "example_old_forms": [
+        [
+          "коза",
+          1
+        ],
+        [
+          "ја",
+          1
+        ],
+        [
+          "заспо",
+          1
+        ],
+        [
+          "кати",
+          1
+        ],
+        [
+          "отишо",
+          1
+        ],
+        [
+          "погле",
+          1
+        ],
+        [
+          "дати",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "коза̑",
+          1
+        ],
+        [
+          "заспо̑",
+          1
+        ],
+        [
+          "ја̏кати",
+          1
+        ],
+        [
+          "отишо̑",
+          1
+        ],
+        [
+          "погле́дати",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SRP19140",
+      "title": "Чедомир Илић : роман",
+      "marks": {
+        "U+0311": 15
+      },
+      "mark_count": 15,
+      "v20_words": 53140,
+      "v21_words": 53131,
+      "v20_eligible": 49979,
+      "v21_eligible": 49977,
+      "changed_canonical_counts": 15,
+      "example_old_forms": [
+        [
+          "са",
+          7
+        ],
+        [
+          "м",
+          6
+        ],
+        [
+          "да",
+          4
+        ],
+        [
+          "на",
+          2
+        ],
+        [
+          "л",
+          1
+        ],
+        [
+          "ма",
+          1
+        ],
+        [
+          "но",
+          1
+        ],
+        [
+          "пла",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "са̑м",
+          6
+        ],
+        [
+          "да̑",
+          4
+        ],
+        [
+          "на̑",
+          2
+        ],
+        [
+          "са̑но",
+          1
+        ],
+        [
+          "пла̑ве",
+          1
+        ],
+        [
+          "ма̑л",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SRP18960",
+      "title": "Господа сељаци: приповетка",
+      "marks": {
+        "U+0311": 1
+      },
+      "mark_count": 1,
+      "v20_words": 29484,
+      "v21_words": 29484,
+      "v20_eligible": 26770,
+      "v21_eligible": 26770,
+      "changed_canonical_counts": 2,
+      "example_old_forms": [
+        [
+          "дводо",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "дводо̑",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "wiki-lazarevic-ab7e48138552",
+      "title": "Он зна све!",
+      "marks": {
+        "U+0311": 4
+      },
+      "mark_count": 4,
+      "v20_words": 7430,
+      "v21_words": 7429,
+      "v20_eligible": 6735,
+      "v21_eligible": 6734,
+      "changed_canonical_counts": 7,
+      "example_old_forms": [
+        [
+          "пòпи",
+          2
+        ],
+        [
+          "руку",
+          1
+        ],
+        [
+          "пȍлу",
+          1
+        ],
+        [
+          "ди",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "пòпи̑",
+          2
+        ],
+        [
+          "руку̑",
+          1
+        ],
+        [
+          "пȍлу̑ди",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "wiki-kocic-f1506027a458",
+      "title": "Ђурини записи",
+      "marks": {
+        "U+0311": 1
+      },
+      "mark_count": 1,
+      "v20_words": 4139,
+      "v21_words": 4139,
+      "v20_eligible": 3769,
+      "v21_eligible": 3769,
+      "changed_canonical_counts": 2,
+      "example_old_forms": [
+        [
+          "записа",
+          1
+        ]
+      ],
+      "example_new_forms": [
+        [
+          "записа̑",
+          1
+        ]
+      ]
+    }
+  ],
+  "note": "All 192 other works contain no Unicode category M marks. No njutn token occurs in frozen corpus. V2.0 artifacts and tokenizer remain unchanged, V2.1 separately versioned."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "author_profile_aggregations_verified": 708,
+  "author_and_volume_pair_cells_verified": 30798,
+  "author_stability_cells_checked": 30798,
+  "high_confidence_works": 127,
+  "high_confidence_metric_views": 9,
+  "exact_source_locators_verified": 16,
+  "source_input_sha256": "f6b9d7710aeae9fc545e4b9ab6a182dd72822d455fc953840bbd0de1c3417764"
+}

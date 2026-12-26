@@ -1,0 +1,2037 @@
+{
+  "runtime": "Python 3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]\n2.3.5 1.17.0 1.8.0 6.1.1\n",
+  "files": {
+    "works.json": {
+      "sha256_baseline": "8b83222c2b542d70a354da01211b9fd0c4fd43d72f86896de77a20487db7aa7d",
+      "sha256_rerun": "8b83222c2b542d70a354da01211b9fd0c4fd43d72f86896de77a20487db7aa7d",
+      "identical": true
+    },
+    "manifest.json": {
+      "sha256_baseline": "cd676b9db2f4e96e7189356b17b70b7d3cddd6c0a9c2410c2816437132084b61",
+      "sha256_rerun": "cd676b9db2f4e96e7189356b17b70b7d3cddd6c0a9c2410c2816437132084b61",
+      "identical": true
+    },
+    "metrics.csv": {
+      "sha256_baseline": "1807adb569a822268be2600b3b4f8ec49cc7a03d62fd3ca7fd8939e0ea97611a",
+      "sha256_rerun": "1807adb569a822268be2600b3b4f8ec49cc7a03d62fd3ca7fd8939e0ea97611a",
+      "identical": true
+    },
+    "rejected.json": {
+      "sha256_baseline": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sha256_rerun": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "identical": true
+    },
+    "similarity.json": {
+      "sha256_baseline": "07bf6038c2c7e6f8c418efaff27c49843e5ff5b982589a3f2317219b6d650884",
+      "sha256_rerun": "07bf6038c2c7e6f8c418efaff27c49843e5ff5b982589a3f2317219b6d650884",
+      "identical": true
+    }
+  },
+  "published_metadata_sha256": "98ef106966762252288ecb6b1147102b27300eb30f58eda9a6f96a15c8c1f973",
+  "published_validation_same": true,
+  "source_checks": [
+    {
+      "id": "SRP18520",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 43579,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18590",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 96866,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18620",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 21011,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18630",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 88050,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18631",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 65502,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18730",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 63707,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18740",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 14393,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18750",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 48626,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18751",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 11057,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18760",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 29861,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18780",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 56959,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18790",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 16371,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18800",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 50662,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18860",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 32824,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18870",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 19105,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18871",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 62452,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18880",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 44513,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18881",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 34859,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18890",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 50638,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18892",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 138994,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18910",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 23539,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18911",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 33390,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18922",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 55350,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18930",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 36604,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18932",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 40478,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18933",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 78266,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18934",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 36261,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18940",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 39815,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18941",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 93906,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18950",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 42720,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18963",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 93428,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18964",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 51132,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18965",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 54974,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18971",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 64984,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18980",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 13575,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18990",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 44997,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18991",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 10045,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18993",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 58843,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19000",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 57389,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19011",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 24680,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19012",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 19296,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19021",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 63058,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19030",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 37704,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19031",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 54627,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19040",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 52799,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19041",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 53356,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19051",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 23971,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19060",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 80529,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19061",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 61521,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19062",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 39933,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19070",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 25762,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19071",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 51015,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19090",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 41956,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19091",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 33789,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19100",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 81419,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19101",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 67241,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19120",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 92443,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19121",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 21118,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19130",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 60112,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19131",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 29237,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19132",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 47547,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19140",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 53140,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19180",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 32407,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19192",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 38608,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18810",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 9592,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18821",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 10942,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18920",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 41201,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18960",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 29484,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19022",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 10068,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19110",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 11965,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18680",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 18984,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18691",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 31397,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18741",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 11123,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18793",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 10166,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18882",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 61921,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18883",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 113498,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18935",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 28444,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18966",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 73743,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19063",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 53785,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19080",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 64625,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19102",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 120020,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19203",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 155512,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18781",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 8541,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18801",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 12615,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18811",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 14038,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18822",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 15002,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP18931",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 12557,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19020",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 46412,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1918a",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 7770,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP19191",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 23534,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1892b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4608,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1893b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1314,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1893c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2651,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1893d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3350,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1894b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 11186,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1897d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5064,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1898c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5874,
+      "input_cache": "differs"
+    },
+    {
+      "id": "SRP1898e",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1550,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1898f",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2730,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1898g",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 21090,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1900b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2776,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1900c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5951,
+      "input_cache": "missing"
+    },
+    {
+      "id": "SRP1901d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1933,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1901e",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2170,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1902a",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1864,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1902b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1565,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1903b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2072,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1903c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3730,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1903d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3875,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1904b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2341,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1906b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1685,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1906c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2084,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1906d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 9585,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1906e",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3690,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1907c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3923,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1907d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2183,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1908a",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1946,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1908b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1917,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1909a",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2421,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1909b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3348,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1910d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2208,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1911b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 11251,
+      "input_cache": "matches"
+    },
+    {
+      "id": "SRP1913b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 25028,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-b444eae39236",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 8473,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-21b7d32ee450",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 9316,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-a5e463556258",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 7303,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226248",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5916,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-bd864eaacacb",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 8515,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-9ffa0263a889",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6880,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-d3347dbf3856",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6718,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226240",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2092,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226245",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 24619,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-lazarevic-103bd2c3ce19",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 8738,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-3130aa814e8b",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6646,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-9269c03baafa",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6405,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-b27bb5108358",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6385,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-stankovic-49b09a1892bd",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3360,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226250",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 20851,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-lazarevic-ab7e48138552",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 7438,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-4f0a0157ebdd",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6045,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-d9da78c45f3e",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5371,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-cdaff4cb381c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5024,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-stankovic-e8b13ecef65c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3110,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226242",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 12080,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-914d0eed5a39",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5629,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-lazarevic-082af1f37de4",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5116,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-b1b6a0b489dd",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4710,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-e108a0dcdbbc",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4600,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-kocic-f1506027a458",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4139,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-stankovic-58ec1b9f8e1a",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2935,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226246",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 11068,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-2dd0b010adad",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4722,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-lazarevic-a88231af6afd",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4524,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-93d306b66107",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4204,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-08e28f5e9ea6",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4153,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-kocic-081cb677000d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3008,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-stankovic-32abcbfc432f",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2008,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226268",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 7037,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-40cfe4a7884c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4486,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-lazarevic-db6f0ed82bb4",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3982,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-6bf180ea90d8",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3880,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-2782bbd5557d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3838,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-stankovic-eb2e61937510",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1743,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-kocic-80323bf0ad0d",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1159,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-corovic-3af61298b0f4",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6759,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226247",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6676,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-b9940ad722db",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4444,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-3623c9c8a2d4",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3816,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-50a19128aabf",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3564,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-lazarevic-cb1f59eba808",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2874,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-kocic-afff96235d62",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1145,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226265",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6675,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-52d799b31bf9",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4238,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-corovic-a55036ce7f8c",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4099,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-6891af866de8",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3425,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-42c90a12caf6",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3078,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-kocic-4b942a59d44e",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1107,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226261",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6145,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-9d13f41ad9d6",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3986,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-corovic-0ca80f375132",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3893,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-a0f40f0781a8",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2824,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-f8e3d0d36697",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2749,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-kocic-4214ff7125a8",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1056,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226244",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 6061,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-77a05cd515c1",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3785,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-corovic-7c0f6becb878",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3695,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-2e549f8545eb",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2173,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-glisic-d5af04008083",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1823,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-kocic-0b32c0fafe08",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1045,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226256",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 5571,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-bf2da771f44a",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3703,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-corovic-6311a7641a38",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3597,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-e30183913031",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2137,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226241",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 4456,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-f9b979e3135e",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3562,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-corovic-98b5b5a78416",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3248,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-cipiko-c9117d33c06f",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 1227,
+      "input_cache": "matches"
+    },
+    {
+      "id": "matavulj-528226267",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3799,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-domanovic-edf18471d7d6",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 3299,
+      "input_cache": "matches"
+    },
+    {
+      "id": "wiki-corovic-ea698e5be431",
+      "source_sha256_match": true,
+      "analysis_sha256_match": true,
+      "txt_sha256_match": true,
+      "tokens": 2982,
+      "input_cache": "matches"
+    }
+  ],
+  "corpus_summary": {
+    "works": 200,
+    "authors": 59,
+    "words": 4649837,
+    "low_confidence": 74,
+    "medieval": 0,
+    "pos_source_counts": {
+      "source-eltec-level2": 76,
+      "srLex-unambiguous-only": 124
+    },
+    "excluded": 0,
+    "bootstrap": 24,
+    "genre_counts": {
+      "Роман": 63,
+      "Приповетка": 136,
+      "Новела": 1
+    },
+    "period_counts": {
+      "1840–1859": 2,
+      "1860–1879": 16,
+      "1880–1899": 60,
+      "1900–1919": 67,
+      "1920–1939": 1,
+      "Година првог издања неутврђена": 42,
+      "1886–1907 (распон збирке)": 12
+    },
+    "unknown_year": 54,
+    "source_counts": {
+      "ELTeC-srp": 64,
+      "ELTeC-srp-ext": 6,
+      "eltec": 20,
+      "ijek": 33,
+      "Wikisource": 63,
+      "Rastko": 14
+    },
+    "min_words": 1045,
+    "max_words": 155512,
+    "median_words": 8541,
+    "stable_combined_pairs": 1117,
+    "total_pairs": 19900
+  },
+  "baseline_validation": {
+    "vocabulary": {
+      "eligible_works": 171,
+      "same_author_nearest": 150,
+      "rate": 0.8772,
+      "chance_mean": 0.0408
+    },
+    "phrases": {
+      "eligible_works": 171,
+      "same_author_nearest": 90,
+      "rate": 0.5263,
+      "chance_mean": 0.0408
+    },
+    "sentences": {
+      "eligible_works": 171,
+      "same_author_nearest": 20,
+      "rate": 0.117,
+      "chance_mean": 0.0408
+    },
+    "dialogue": {
+      "eligible_works": 171,
+      "same_author_nearest": 4,
+      "rate": 0.0234,
+      "chance_mean": 0.0408
+    },
+    "punctuation": {
+      "eligible_works": 171,
+      "same_author_nearest": 61,
+      "rate": 0.3567,
+      "chance_mean": 0.0408
+    },
+    "characters": {
+      "eligible_works": 171,
+      "same_author_nearest": 96,
+      "rate": 0.5614,
+      "chance_mean": 0.0408
+    },
+    "combined": {
+      "eligible_works": 171,
+      "same_author_nearest": 134,
+      "rate": 0.7836,
+      "chance_mean": 0.0408
+    },
+    "vocab_char_spearman": 0.3534
+  },
+  "rerun_validation": {
+    "vocabulary": {
+      "eligible_works": 171,
+      "same_author_nearest": 150,
+      "rate": 0.8772,
+      "chance_mean": 0.0408
+    },
+    "phrases": {
+      "eligible_works": 171,
+      "same_author_nearest": 90,
+      "rate": 0.5263,
+      "chance_mean": 0.0408
+    },
+    "sentences": {
+      "eligible_works": 171,
+      "same_author_nearest": 20,
+      "rate": 0.117,
+      "chance_mean": 0.0408
+    },
+    "dialogue": {
+      "eligible_works": 171,
+      "same_author_nearest": 4,
+      "rate": 0.0234,
+      "chance_mean": 0.0408
+    },
+    "punctuation": {
+      "eligible_works": 171,
+      "same_author_nearest": 61,
+      "rate": 0.3567,
+      "chance_mean": 0.0408
+    },
+    "characters": {
+      "eligible_works": 171,
+      "same_author_nearest": 96,
+      "rate": 0.5614,
+      "chance_mean": 0.0408
+    },
+    "combined": {
+      "eligible_works": 171,
+      "same_author_nearest": 134,
+      "rate": 0.7836,
+      "chance_mean": 0.0408
+    },
+    "vocab_char_spearman": 0.3534
+  },
+  "random_expectation_exact": 0.040847512415880576,
+  "matrix_comparisons": {
+    "vocabulary": {
+      "similarity": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      },
+      "rounded_nearest_changes": 0,
+      "rounded_nearest_ties": 1,
+      "rounded_nearest_same_author": 150,
+      "stability": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      }
+    },
+    "phrases": {
+      "similarity": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      },
+      "rounded_nearest_changes": 0,
+      "rounded_nearest_ties": 0,
+      "rounded_nearest_same_author": 90,
+      "stability": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      }
+    },
+    "sentences": {
+      "similarity": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      },
+      "rounded_nearest_changes": 0,
+      "rounded_nearest_ties": 2,
+      "rounded_nearest_same_author": 20,
+      "stability": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      }
+    },
+    "dialogue": {
+      "similarity": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      },
+      "rounded_nearest_changes": 0,
+      "rounded_nearest_ties": 0,
+      "rounded_nearest_same_author": 4,
+      "stability": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      }
+    },
+    "punctuation": {
+      "similarity": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      },
+      "rounded_nearest_changes": 0,
+      "rounded_nearest_ties": 0,
+      "rounded_nearest_same_author": 61,
+      "stability": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      }
+    },
+    "characters": {
+      "similarity": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      },
+      "rounded_nearest_changes": 0,
+      "rounded_nearest_ties": 1,
+      "rounded_nearest_same_author": 96,
+      "stability": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      }
+    },
+    "combined": {
+      "similarity": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      },
+      "rounded_nearest_changes": 0,
+      "rounded_nearest_ties": 0,
+      "rounded_nearest_same_author": 134,
+      "stability": {
+        "max_abs_delta": 0.0,
+        "pairs_changed": 0,
+        "pairs_compared": 19900
+      }
+    }
+  },
+  "pair_without_vocabulary": {
+    "work_a": "SRP18931",
+    "title_a": "Божићна печеница : приповетка",
+    "author_a": "Стеван Сремац",
+    "work_b": "SRP18941",
+    "title_b": "Поп Ћира и поп Спира : приповетка",
+    "author_b": "Стеван Сремац",
+    "original_rank": 1,
+    "without_vocab_rank": 53,
+    "combined_stored": 0.75305,
+    "reconstructed_weighted": 0.7530525,
+    "without_vocab": 0.7395815384615385,
+    "contributions": {
+      "vocabulary": {
+        "similarity": 0.77807,
+        "weight": 0.35,
+        "contribution": 0.27232449999999997
+      },
+      "phrases": {
+        "similarity": 0.52135,
+        "weight": 0.25,
+        "contribution": 0.1303375
+      },
+      "sentences": {
+        "similarity": 0.99911,
+        "weight": 0.15,
+        "contribution": 0.1498665
+      },
+      "dialogue": {
+        "similarity": 0.87967,
+        "weight": 0.1,
+        "contribution": 0.087967
+      },
+      "punctuation": {
+        "similarity": 0.75038,
+        "weight": 0.15,
+        "contribution": 0.112557
+      }
+    },
+    "caveat": "Rounded stored values (5 decimals); ranks use corpus order as tie break. No medieval works."
+  },
+  "duplicates_excluded_prior_to_analysis": [
+    {
+      "id": "SRP18891",
+      "title": "Борци : роман из сеоског живота. Свеска 1",
+      "reason": "part/volume only, full work not confirmed"
+    },
+    {
+      "id": "SRP19025",
+      "title": "Страдија. 1",
+      "reason": "part/volume only, full work not confirmed"
+    },
+    {
+      "id": "SRP18923",
+      "title": "Београдске тајне : историски роман из српске прошлости, с краја прошлог века!. Св. 1",
+      "reason": "part/volume only, full work not confirmed"
+    },
+    {
+      "id": "wiki-lazarevic-952a4e783e9a",
+      "title": "Швабица",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-lazarevic-d66567bef1b1",
+      "title": "Школска икона",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-lazarevic-21e1589f3d46",
+      "title": "Вертер",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-corovic-87f83c73cfe9",
+      "title": "Догађај",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-stankovic-0249f589fcd7",
+      "title": "Баба Стана",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-kocic-8abada4704ae",
+      "title": "Гроб Слатке Душе",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-kocic-17ce05966f82",
+      "title": "Вуков гај",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-kocic-361fd1cb21a0",
+      "title": "Кроз мећаву",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-kocic-35379b1eb79b",
+      "title": "Мргуда",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    },
+    {
+      "id": "wiki-kocic-d26873823490",
+      "title": "Мрачајски прото",
+      "reason": "duplicate canonical authored work or exact normalized text"
+    }
+  ],
+  "analysis_rejected": [],
+  "annotation_sha_verification": "Compare before/after checksum manifests in records.",
+  "elapsed_seconds": {
+    "annotated_cached": 5.0,
+    "analysis": 180.348,
+    "finalize": 0.645
+  },
+  "annotation_cached_count": 79,
+  "exact_TEI_body_reextractions": 123,
+  "source_cache_discrepancies_resolved": [
+    {
+      "id": "SRP1898c",
+      "issue": "Original intermediate XML and TXT overwritten by SRP1900c upstream XML ID collision; pin fetched independently; body bytes exactly equal frozen input JSON; current dossier header requires correction."
+    },
+    {
+      "id": "SRP1900c",
+      "issue": "Intermediate cache absent due to upstream XML ID collision; pin fetched independently; body bytes equal frozen input JSON."
+    }
+  ],
+  "example_preparation": [
+    {
+      "id": "SRP18520",
+      "raw_tei_text_tokens_including_apparatus": 44111,
+      "analysis_tokens": 43579,
+      "heads": 21,
+      "notes": 0,
+      "verse_lines": 85,
+      "original_script_changed": false
+    },
+    {
+      "id": "SRP19020",
+      "raw_tei_text_tokens_including_apparatus": 48388,
+      "analysis_tokens": 46412,
+      "heads": 30,
+      "notes": 52,
+      "verse_lines": 0,
+      "original_script_changed": false
+    },
+    {
+      "id": "SRP19180",
+      "raw_tei_text_tokens_including_apparatus": 32450,
+      "analysis_tokens": 32407,
+      "heads": 9,
+      "notes": 0,
+      "verse_lines": 0,
+      "original_script_changed": true
+    }
+  ],
+  "limits": [
+    "This is computational reproducibility using frozen inputs, not independent new text collation or human POS accuracy check.",
+    "POS source annotations were cached artifacts and all 79 were reused, not re-extracted from newly acquired level 2 XML.",
+    "The original model includes one-letter words, uses global phrase and frequency feature selection, and uses simple same-author nearest neighbor, not held-out validation.",
+    "The prior nearest-neighbor calculation uses raw unrounded internal similarity; rounded exports reproduce the same counts, but ties occur in vocabulary/sentences/characters.",
+    "Original corpus includes 74 low-confidence length <5000, 54 unknown year (12 explicitly publication ranges), 63 local source texts, 137 external-source witnesses; no graduate-level collation implied.",
+    "Source cache conflict must be addressed independently of the exact verified analytical inputs."
+  ]
+}

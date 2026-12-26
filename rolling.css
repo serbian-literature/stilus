@@ -1,0 +1,42 @@
+/* Independent Rolling Delta work-detail panel; inherits Stilus/Theoria typography. */
+.rolling-panel{margin:2.1rem 0 1rem;padding:1.25rem 0;border-top:1px solid var(--line,#dfd8c8);min-width:0}
+.rolling-panel>h2{margin:0 0 .7rem;font-family:inherit}
+.rolling-panel>p{margin:.55rem 0;line-height:1.55}
+.rolling-controls{display:grid;grid-template-columns:minmax(9rem,1fr) minmax(7rem,.8fr) minmax(10rem,1.3fr);gap:.75rem;margin:1.2rem 0}
+.rolling-controls label,.rolling-selection label{display:flex;flex-direction:column;gap:.35rem;min-width:0;font-size:.91em}
+.rolling-controls input,.rolling-controls select{width:100%;box-sizing:border-box;min-height:2.65rem;border:1px solid var(--line,#d8ceba);background:var(--paper,#fffdf7);color:var(--ink,#302b24);border-radius:3px;padding:.45rem .65rem;font:inherit}
+.rolling-note,.rolling-status{font-size:.9em;color:var(--muted,#655e52);overflow-wrap:anywhere}
+.rolling-warning{border-inline-start:3px solid var(--accent,#a2761b);padding-inline-start:.65rem;color:var(--ink,#302b24)}
+.rolling-chart{min-width:0;margin:.8rem 0}
+.rolling-svg{display:block;width:100%;height:auto;overflow:visible;max-width:100%;user-select:none;touch-action:pan-y}
+.rolling-grid{stroke:var(--line,#e2dbc8);stroke-width:1;vector-effect:non-scaling-stroke}
+.rolling-ticks{font:12px system-ui,sans-serif;fill:var(--muted,#655e52)}
+.rolling-line{stroke:var(--accent,#a2761b);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.rolling-line.gap{stroke-dasharray:3 4}
+.rolling-point{fill:var(--accent,#a2761b);stroke:var(--paper,#fffdf7);stroke-width:1;cursor:pointer}
+.rolling-point.selected{r:6;stroke:var(--ink,#302b24);stroke-width:2}
+.rolling-selection{display:grid;grid-template-columns:auto minmax(6rem,1fr) auto;gap:.6rem;align-items:end;margin:.6rem 0 1.1rem}
+.rolling-selection:empty{display:none}
+.rolling-selection input[type=range]{width:100%;accent-color:var(--accent,#a2761b);min-height:2.5rem;cursor:pointer}
+.rolling-panel button{font:inherit;border:1px solid var(--line,#d8ceba);background:var(--paper,#fffdf7);color:var(--ink,#302b24);border-radius:3px;padding:.45rem .75rem;cursor:pointer}
+.rolling-panel button:disabled{opacity:.45;cursor:default}
+.rolling-panel :focus-visible{outline:2px solid var(--accent,#a2761b);outline-offset:3px}
+.rolling-detail{background:var(--paper,#fffdf7);border:1px solid var(--line,#dfd8c8);border-radius:3px;padding:.85rem 1rem;margin:0 0 1.1rem;min-width:0}
+.rolling-detail:empty{display:none}
+.rolling-detail h3{margin:0 0 .7rem}
+.rolling-metadata{display:grid;grid-template-columns:minmax(7rem,0.8fr) minmax(0,1.5fr);gap:.45rem .65rem;margin:.25rem 0 1rem;line-height:1.45;font-size:.87em}
+.rolling-metadata dt{color:var(--muted,#655e52)}
+.rolling-metadata dd{margin:0;overflow-wrap:anywhere}
+.rolling-actions{display:flex;gap:.65rem 1rem;flex-wrap:wrap;margin:.6rem 0}
+.rolling-actions a{color:var(--accent,#8b631a);text-decoration:underline;text-underline-offset:3px}
+.rolling-passage{border-top:1px solid var(--line,#dfd8c8);margin-top:.85rem;padding-top:.6rem;min-width:0}
+.rolling-excerpt{white-space:pre-wrap;line-height:1.7;max-height:23rem;overflow:auto;padding:.3rem .65rem .3rem .1rem;overflow-wrap:anywhere}
+.rolling-table{margin:.8rem 0}
+.rolling-table summary{cursor:pointer;padding:.5rem 0;color:var(--ink,#302b24);font-weight:600}
+.rolling-table-wrap{overflow-x:auto;margin:.55rem 0}
+.rolling-table table{width:100%;border-collapse:collapse;font-size:.86em}
+.rolling-table th,.rolling-table td{text-align:left;padding:.45rem;vertical-align:top;border-bottom:1px solid var(--line,#e5dfd0)}
+.rolling-table td button{padding:.3rem .5rem;white-space:nowrap}
+.rolling-pagination{display:flex;gap:.7rem;align-items:center;justify-content:space-between;font-size:.85em;margin:.7rem 0}
+@media(max-width:620px){.rolling-controls{grid-template-columns:1fr 1fr;gap:.45rem}.rolling-controls label:last-child{grid-column:1/-1}.rolling-panel{padding-inline:0}.rolling-detail{padding:.7rem .65rem}.rolling-metadata{grid-template-columns:1fr;gap:.16rem;line-height:1.4}.rolling-metadata dd{margin-bottom:.5rem}.rolling-excerpt{max-height:19rem}.rolling-ticks{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.rolling-panel *{scroll-behavior:auto!important}}
