@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "same_accepted_200_profiles": true,
+  "same_work_pair_cells": 179100,
+  "maximum_absolute_score_difference": 3.885780586188048e-15,
+  "top8_sets_exact": 1800,
+  "note": "Compiled Jensen\u2013Shannon metric normalized to base 2 and vectorized tie-aware topK produce accepted V2.1 score and neighbor identities within 1e-12; period mask false for frozen 200."
+}

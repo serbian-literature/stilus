@@ -1,0 +1,1215 @@
+{
+  "status": "PASS",
+  "source_sha256": "f6b9d7710aeae9fc545e4b9ab6a182dd72822d455fc953840bbd0de1c3417764",
+  "works": 200,
+  "words": 4656280,
+  "marked_works": 8,
+  "token_record_equality": true,
+  "filtered_count_cells": 323400,
+  "unfiltered_count_cells": 323400,
+  "tokenizer_fast_sha256": "49cf5fdaa395ff7fb54b4bfae394f624a9294d83a6fdae7e2cb054e9ec40e5e7",
+  "runtime_seconds": 419.4837770462036,
+  "checks": [
+    {
+      "id": "SRP18520",
+      "words": 43579,
+      "eligible": 40156,
+      "marked": false
+    },
+    {
+      "id": "SRP18590",
+      "words": 96866,
+      "eligible": 89680,
+      "marked": false
+    },
+    {
+      "id": "SRP18620",
+      "words": 21011,
+      "eligible": 19624,
+      "marked": false
+    },
+    {
+      "id": "SRP18630",
+      "words": 88013,
+      "eligible": 82073,
+      "marked": false
+    },
+    {
+      "id": "SRP18631",
+      "words": 65502,
+      "eligible": 61314,
+      "marked": false
+    },
+    {
+      "id": "SRP18730",
+      "words": 63707,
+      "eligible": 57995,
+      "marked": false
+    },
+    {
+      "id": "SRP18740",
+      "words": 14393,
+      "eligible": 13208,
+      "marked": false
+    },
+    {
+      "id": "SRP18750",
+      "words": 48626,
+      "eligible": 44698,
+      "marked": false
+    },
+    {
+      "id": "SRP18751",
+      "words": 11048,
+      "eligible": 10225,
+      "marked": true
+    },
+    {
+      "id": "SRP18760",
+      "words": 29861,
+      "eligible": 27333,
+      "marked": false
+    },
+    {
+      "id": "SRP18780",
+      "words": 56959,
+      "eligible": 52327,
+      "marked": false
+    },
+    {
+      "id": "SRP18790",
+      "words": 16371,
+      "eligible": 14929,
+      "marked": false
+    },
+    {
+      "id": "SRP18800",
+      "words": 50662,
+      "eligible": 46243,
+      "marked": false
+    },
+    {
+      "id": "SRP18860",
+      "words": 32824,
+      "eligible": 29833,
+      "marked": false
+    },
+    {
+      "id": "SRP18870",
+      "words": 19105,
+      "eligible": 17546,
+      "marked": false
+    },
+    {
+      "id": "SRP18871",
+      "words": 62452,
+      "eligible": 57250,
+      "marked": false
+    },
+    {
+      "id": "SRP18880",
+      "words": 44513,
+      "eligible": 40493,
+      "marked": false
+    },
+    {
+      "id": "SRP18881",
+      "words": 34859,
+      "eligible": 32052,
+      "marked": false
+    },
+    {
+      "id": "SRP18890",
+      "words": 50638,
+      "eligible": 46793,
+      "marked": false
+    },
+    {
+      "id": "SRP18892",
+      "words": 138994,
+      "eligible": 127620,
+      "marked": false
+    },
+    {
+      "id": "SRP18910",
+      "words": 23539,
+      "eligible": 21471,
+      "marked": false
+    },
+    {
+      "id": "SRP18911",
+      "words": 33390,
+      "eligible": 30920,
+      "marked": false
+    },
+    {
+      "id": "SRP18922",
+      "words": 55350,
+      "eligible": 51052,
+      "marked": false
+    },
+    {
+      "id": "SRP18930",
+      "words": 36600,
+      "eligible": 33435,
+      "marked": true
+    },
+    {
+      "id": "SRP18932",
+      "words": 40478,
+      "eligible": 37048,
+      "marked": false
+    },
+    {
+      "id": "SRP18933",
+      "words": 78266,
+      "eligible": 71466,
+      "marked": false
+    },
+    {
+      "id": "SRP18934",
+      "words": 36261,
+      "eligible": 33236,
+      "marked": false
+    },
+    {
+      "id": "SRP18940",
+      "words": 39815,
+      "eligible": 36694,
+      "marked": false
+    },
+    {
+      "id": "SRP18941",
+      "words": 93906,
+      "eligible": 84600,
+      "marked": false
+    },
+    {
+      "id": "SRP18950",
+      "words": 42720,
+      "eligible": 38794,
+      "marked": false
+    },
+    {
+      "id": "SRP18963",
+      "words": 93427,
+      "eligible": 86859,
+      "marked": true
+    },
+    {
+      "id": "SRP18964",
+      "words": 51132,
+      "eligible": 46300,
+      "marked": false
+    },
+    {
+      "id": "SRP18965",
+      "words": 54974,
+      "eligible": 49886,
+      "marked": false
+    },
+    {
+      "id": "SRP18971",
+      "words": 64984,
+      "eligible": 60042,
+      "marked": false
+    },
+    {
+      "id": "SRP18980",
+      "words": 13575,
+      "eligible": 12534,
+      "marked": false
+    },
+    {
+      "id": "SRP18990",
+      "words": 44997,
+      "eligible": 41208,
+      "marked": false
+    },
+    {
+      "id": "SRP18991",
+      "words": 10045,
+      "eligible": 9073,
+      "marked": false
+    },
+    {
+      "id": "SRP18993",
+      "words": 58843,
+      "eligible": 54260,
+      "marked": false
+    },
+    {
+      "id": "SRP19000",
+      "words": 57387,
+      "eligible": 52574,
+      "marked": true
+    },
+    {
+      "id": "SRP19011",
+      "words": 24680,
+      "eligible": 22088,
+      "marked": false
+    },
+    {
+      "id": "SRP19012",
+      "words": 19296,
+      "eligible": 17851,
+      "marked": false
+    },
+    {
+      "id": "SRP19021",
+      "words": 63058,
+      "eligible": 57887,
+      "marked": false
+    },
+    {
+      "id": "SRP19030",
+      "words": 37704,
+      "eligible": 34027,
+      "marked": false
+    },
+    {
+      "id": "SRP19031",
+      "words": 54627,
+      "eligible": 50401,
+      "marked": false
+    },
+    {
+      "id": "SRP19040",
+      "words": 52799,
+      "eligible": 48348,
+      "marked": false
+    },
+    {
+      "id": "SRP19041",
+      "words": 53356,
+      "eligible": 48100,
+      "marked": false
+    },
+    {
+      "id": "SRP19051",
+      "words": 23971,
+      "eligible": 21834,
+      "marked": false
+    },
+    {
+      "id": "SRP19060",
+      "words": 80529,
+      "eligible": 73560,
+      "marked": false
+    },
+    {
+      "id": "SRP19061",
+      "words": 61521,
+      "eligible": 56731,
+      "marked": false
+    },
+    {
+      "id": "SRP19062",
+      "words": 39933,
+      "eligible": 36229,
+      "marked": false
+    },
+    {
+      "id": "SRP19070",
+      "words": 25762,
+      "eligible": 23516,
+      "marked": false
+    },
+    {
+      "id": "SRP19071",
+      "words": 51015,
+      "eligible": 45827,
+      "marked": false
+    },
+    {
+      "id": "SRP19090",
+      "words": 41956,
+      "eligible": 38024,
+      "marked": false
+    },
+    {
+      "id": "SRP19091",
+      "words": 33789,
+      "eligible": 31124,
+      "marked": false
+    },
+    {
+      "id": "SRP19100",
+      "words": 81419,
+      "eligible": 75889,
+      "marked": false
+    },
+    {
+      "id": "SRP19101",
+      "words": 67241,
+      "eligible": 61051,
+      "marked": false
+    },
+    {
+      "id": "SRP19120",
+      "words": 92443,
+      "eligible": 84367,
+      "marked": false
+    },
+    {
+      "id": "SRP19121",
+      "words": 21118,
+      "eligible": 18910,
+      "marked": false
+    },
+    {
+      "id": "SRP19130",
+      "words": 60112,
+      "eligible": 54739,
+      "marked": false
+    },
+    {
+      "id": "SRP19131",
+      "words": 29237,
+      "eligible": 27272,
+      "marked": false
+    },
+    {
+      "id": "SRP19132",
+      "words": 47547,
+      "eligible": 42926,
+      "marked": false
+    },
+    {
+      "id": "SRP19140",
+      "words": 53131,
+      "eligible": 49977,
+      "marked": true
+    },
+    {
+      "id": "SRP19180",
+      "words": 32407,
+      "eligible": 29777,
+      "marked": false
+    },
+    {
+      "id": "SRP19192",
+      "words": 38608,
+      "eligible": 35424,
+      "marked": false
+    },
+    {
+      "id": "SRP18810",
+      "words": 9592,
+      "eligible": 8834,
+      "marked": false
+    },
+    {
+      "id": "SRP18821",
+      "words": 10942,
+      "eligible": 10057,
+      "marked": false
+    },
+    {
+      "id": "SRP18920",
+      "words": 41201,
+      "eligible": 37796,
+      "marked": false
+    },
+    {
+      "id": "SRP18960",
+      "words": 29484,
+      "eligible": 26770,
+      "marked": true
+    },
+    {
+      "id": "SRP19022",
+      "words": 10068,
+      "eligible": 9256,
+      "marked": false
+    },
+    {
+      "id": "SRP19110",
+      "words": 11965,
+      "eligible": 11198,
+      "marked": false
+    },
+    {
+      "id": "SRP18680",
+      "words": 18984,
+      "eligible": 17443,
+      "marked": false
+    },
+    {
+      "id": "SRP18691",
+      "words": 31397,
+      "eligible": 29271,
+      "marked": false
+    },
+    {
+      "id": "SRP18741",
+      "words": 11123,
+      "eligible": 10323,
+      "marked": false
+    },
+    {
+      "id": "SRP18793",
+      "words": 10166,
+      "eligible": 9454,
+      "marked": false
+    },
+    {
+      "id": "SRP18882",
+      "words": 61921,
+      "eligible": 57215,
+      "marked": false
+    },
+    {
+      "id": "SRP18883",
+      "words": 113498,
+      "eligible": 105082,
+      "marked": false
+    },
+    {
+      "id": "SRP18935",
+      "words": 28444,
+      "eligible": 25915,
+      "marked": false
+    },
+    {
+      "id": "SRP18966",
+      "words": 73743,
+      "eligible": 67679,
+      "marked": false
+    },
+    {
+      "id": "SRP19063",
+      "words": 53785,
+      "eligible": 47413,
+      "marked": false
+    },
+    {
+      "id": "SRP19080",
+      "words": 64625,
+      "eligible": 59387,
+      "marked": false
+    },
+    {
+      "id": "SRP19102",
+      "words": 120020,
+      "eligible": 104524,
+      "marked": false
+    },
+    {
+      "id": "SRP19203",
+      "words": 155512,
+      "eligible": 142610,
+      "marked": false
+    },
+    {
+      "id": "SRP18781",
+      "words": 8541,
+      "eligible": 7798,
+      "marked": false
+    },
+    {
+      "id": "SRP18801",
+      "words": 12615,
+      "eligible": 11376,
+      "marked": false
+    },
+    {
+      "id": "SRP18811",
+      "words": 14038,
+      "eligible": 12772,
+      "marked": false
+    },
+    {
+      "id": "SRP18822",
+      "words": 15002,
+      "eligible": 13922,
+      "marked": false
+    },
+    {
+      "id": "SRP18931",
+      "words": 12557,
+      "eligible": 11321,
+      "marked": false
+    },
+    {
+      "id": "SRP19020",
+      "words": 46412,
+      "eligible": 42157,
+      "marked": false
+    },
+    {
+      "id": "SRP1918a",
+      "words": 7770,
+      "eligible": 7074,
+      "marked": false
+    },
+    {
+      "id": "SRP19191",
+      "words": 23534,
+      "eligible": 21433,
+      "marked": false
+    },
+    {
+      "id": "SRP1892b",
+      "words": 4608,
+      "eligible": 4220,
+      "marked": false
+    },
+    {
+      "id": "SRP1893b",
+      "words": 1314,
+      "eligible": 1212,
+      "marked": false
+    },
+    {
+      "id": "SRP1893c",
+      "words": 2651,
+      "eligible": 2454,
+      "marked": false
+    },
+    {
+      "id": "SRP1893d",
+      "words": 3350,
+      "eligible": 3093,
+      "marked": false
+    },
+    {
+      "id": "SRP1894b",
+      "words": 11186,
+      "eligible": 10162,
+      "marked": false
+    },
+    {
+      "id": "SRP1897d",
+      "words": 5064,
+      "eligible": 4699,
+      "marked": false
+    },
+    {
+      "id": "SRP1898c",
+      "words": 5874,
+      "eligible": 5441,
+      "marked": false
+    },
+    {
+      "id": "SRP1898e",
+      "words": 1550,
+      "eligible": 1396,
+      "marked": false
+    },
+    {
+      "id": "SRP1898f",
+      "words": 2730,
+      "eligible": 2492,
+      "marked": false
+    },
+    {
+      "id": "SRP1898g",
+      "words": 21090,
+      "eligible": 19258,
+      "marked": false
+    },
+    {
+      "id": "SRP1900b",
+      "words": 2776,
+      "eligible": 2563,
+      "marked": false
+    },
+    {
+      "id": "SRP1900c",
+      "words": 5951,
+      "eligible": 5523,
+      "marked": false
+    },
+    {
+      "id": "SRP1901d",
+      "words": 1933,
+      "eligible": 1772,
+      "marked": false
+    },
+    {
+      "id": "SRP1901e",
+      "words": 2170,
+      "eligible": 1965,
+      "marked": false
+    },
+    {
+      "id": "SRP1902a",
+      "words": 1864,
+      "eligible": 1721,
+      "marked": false
+    },
+    {
+      "id": "SRP1902b",
+      "words": 1565,
+      "eligible": 1425,
+      "marked": false
+    },
+    {
+      "id": "SRP1903b",
+      "words": 2072,
+      "eligible": 1895,
+      "marked": false
+    },
+    {
+      "id": "SRP1903c",
+      "words": 3730,
+      "eligible": 3437,
+      "marked": false
+    },
+    {
+      "id": "SRP1903d",
+      "words": 3875,
+      "eligible": 3595,
+      "marked": false
+    },
+    {
+      "id": "SRP1904b",
+      "words": 2341,
+      "eligible": 2139,
+      "marked": false
+    },
+    {
+      "id": "SRP1906b",
+      "words": 1685,
+      "eligible": 1542,
+      "marked": false
+    },
+    {
+      "id": "SRP1906c",
+      "words": 2084,
+      "eligible": 1904,
+      "marked": false
+    },
+    {
+      "id": "SRP1906d",
+      "words": 9585,
+      "eligible": 8864,
+      "marked": false
+    },
+    {
+      "id": "SRP1906e",
+      "words": 3690,
+      "eligible": 3272,
+      "marked": false
+    },
+    {
+      "id": "SRP1907c",
+      "words": 3923,
+      "eligible": 3465,
+      "marked": false
+    },
+    {
+      "id": "SRP1907d",
+      "words": 2183,
+      "eligible": 2009,
+      "marked": false
+    },
+    {
+      "id": "SRP1908a",
+      "words": 1946,
+      "eligible": 1782,
+      "marked": false
+    },
+    {
+      "id": "SRP1908b",
+      "words": 1917,
+      "eligible": 1752,
+      "marked": false
+    },
+    {
+      "id": "SRP1909a",
+      "words": 2421,
+      "eligible": 2164,
+      "marked": false
+    },
+    {
+      "id": "SRP1909b",
+      "words": 3348,
+      "eligible": 2934,
+      "marked": false
+    },
+    {
+      "id": "SRP1910d",
+      "words": 2208,
+      "eligible": 1940,
+      "marked": false
+    },
+    {
+      "id": "SRP1911b",
+      "words": 11251,
+      "eligible": 9833,
+      "marked": false
+    },
+    {
+      "id": "SRP1913b",
+      "words": 25028,
+      "eligible": 22991,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-b444eae39236",
+      "words": 8473,
+      "eligible": 7709,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-21b7d32ee450",
+      "words": 9316,
+      "eligible": 8615,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-a5e463556258",
+      "words": 7303,
+      "eligible": 6679,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226248",
+      "words": 5916,
+      "eligible": 5457,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-bd864eaacacb",
+      "words": 8514,
+      "eligible": 7655,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-9ffa0263a889",
+      "words": 6880,
+      "eligible": 6268,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-d3347dbf3856",
+      "words": 6718,
+      "eligible": 6195,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226240",
+      "words": 2092,
+      "eligible": 1924,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226245",
+      "words": 24619,
+      "eligible": 22647,
+      "marked": false
+    },
+    {
+      "id": "wiki-lazarevic-103bd2c3ce19",
+      "words": 8738,
+      "eligible": 7922,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-3130aa814e8b",
+      "words": 6646,
+      "eligible": 6062,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-9269c03baafa",
+      "words": 6405,
+      "eligible": 5920,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-b27bb5108358",
+      "words": 6381,
+      "eligible": 5787,
+      "marked": false
+    },
+    {
+      "id": "wiki-stankovic-49b09a1892bd",
+      "words": 3320,
+      "eligible": 3003,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226250",
+      "words": 20851,
+      "eligible": 19230,
+      "marked": false
+    },
+    {
+      "id": "wiki-lazarevic-ab7e48138552",
+      "words": 7429,
+      "eligible": 6734,
+      "marked": true
+    },
+    {
+      "id": "wiki-domanovic-4f0a0157ebdd",
+      "words": 6242,
+      "eligible": 5676,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-d9da78c45f3e",
+      "words": 11175,
+      "eligible": 10055,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-cdaff4cb381c",
+      "words": 5024,
+      "eligible": 4642,
+      "marked": false
+    },
+    {
+      "id": "wiki-stankovic-e8b13ecef65c",
+      "words": 3096,
+      "eligible": 2787,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226242",
+      "words": 12080,
+      "eligible": 11141,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-914d0eed5a39",
+      "words": 5629,
+      "eligible": 5134,
+      "marked": false
+    },
+    {
+      "id": "wiki-lazarevic-082af1f37de4",
+      "words": 5116,
+      "eligible": 4724,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-b1b6a0b489dd",
+      "words": 4710,
+      "eligible": 4310,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-e108a0dcdbbc",
+      "words": 4598,
+      "eligible": 4156,
+      "marked": false
+    },
+    {
+      "id": "wiki-kocic-f1506027a458",
+      "words": 4139,
+      "eligible": 3769,
+      "marked": true
+    },
+    {
+      "id": "wiki-stankovic-58ec1b9f8e1a",
+      "words": 2931,
+      "eligible": 2656,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226246",
+      "words": 11068,
+      "eligible": 10254,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-2dd0b010adad",
+      "words": 4722,
+      "eligible": 4266,
+      "marked": false
+    },
+    {
+      "id": "wiki-lazarevic-a88231af6afd",
+      "words": 4524,
+      "eligible": 4140,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-93d306b66107",
+      "words": 4203,
+      "eligible": 3742,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-08e28f5e9ea6",
+      "words": 4153,
+      "eligible": 3816,
+      "marked": false
+    },
+    {
+      "id": "wiki-kocic-081cb677000d",
+      "words": 3008,
+      "eligible": 2765,
+      "marked": false
+    },
+    {
+      "id": "wiki-stankovic-32abcbfc432f",
+      "words": 1998,
+      "eligible": 1812,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226268",
+      "words": 7037,
+      "eligible": 6454,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-40cfe4a7884c",
+      "words": 5119,
+      "eligible": 4645,
+      "marked": false
+    },
+    {
+      "id": "wiki-lazarevic-db6f0ed82bb4",
+      "words": 3982,
+      "eligible": 3622,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-6bf180ea90d8",
+      "words": 3879,
+      "eligible": 3479,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-2782bbd5557d",
+      "words": 3838,
+      "eligible": 3508,
+      "marked": false
+    },
+    {
+      "id": "wiki-stankovic-eb2e61937510",
+      "words": 1728,
+      "eligible": 1559,
+      "marked": false
+    },
+    {
+      "id": "wiki-kocic-80323bf0ad0d",
+      "words": 1159,
+      "eligible": 1043,
+      "marked": false
+    },
+    {
+      "id": "wiki-corovic-3af61298b0f4",
+      "words": 6749,
+      "eligible": 6204,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226247",
+      "words": 6676,
+      "eligible": 6134,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-b9940ad722db",
+      "words": 4444,
+      "eligible": 4049,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-3623c9c8a2d4",
+      "words": 3814,
+      "eligible": 3414,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-50a19128aabf",
+      "words": 3564,
+      "eligible": 3298,
+      "marked": false
+    },
+    {
+      "id": "wiki-lazarevic-cb1f59eba808",
+      "words": 2874,
+      "eligible": 2611,
+      "marked": false
+    },
+    {
+      "id": "wiki-kocic-afff96235d62",
+      "words": 1145,
+      "eligible": 1069,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226265",
+      "words": 6675,
+      "eligible": 6099,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-52d799b31bf9",
+      "words": 4238,
+      "eligible": 3933,
+      "marked": false
+    },
+    {
+      "id": "wiki-corovic-a55036ce7f8c",
+      "words": 4099,
+      "eligible": 3740,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-6891af866de8",
+      "words": 3425,
+      "eligible": 3143,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-42c90a12caf6",
+      "words": 3074,
+      "eligible": 2848,
+      "marked": false
+    },
+    {
+      "id": "wiki-kocic-4b942a59d44e",
+      "words": 1107,
+      "eligible": 1041,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226261",
+      "words": 6145,
+      "eligible": 5622,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-9d13f41ad9d6",
+      "words": 3983,
+      "eligible": 3638,
+      "marked": false
+    },
+    {
+      "id": "wiki-corovic-0ca80f375132",
+      "words": 3893,
+      "eligible": 3560,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-a0f40f0781a8",
+      "words": 2821,
+      "eligible": 2595,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-f8e3d0d36697",
+      "words": 2749,
+      "eligible": 2538,
+      "marked": false
+    },
+    {
+      "id": "wiki-kocic-4214ff7125a8",
+      "words": 1056,
+      "eligible": 928,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226244",
+      "words": 6061,
+      "eligible": 5652,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-77a05cd515c1",
+      "words": 3785,
+      "eligible": 3446,
+      "marked": false
+    },
+    {
+      "id": "wiki-corovic-7c0f6becb878",
+      "words": 3695,
+      "eligible": 3398,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-2e549f8545eb",
+      "words": 2171,
+      "eligible": 1973,
+      "marked": false
+    },
+    {
+      "id": "wiki-glisic-d5af04008083",
+      "words": 1823,
+      "eligible": 1691,
+      "marked": false
+    },
+    {
+      "id": "wiki-kocic-0b32c0fafe08",
+      "words": 1045,
+      "eligible": 931,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226256",
+      "words": 5571,
+      "eligible": 5070,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-bf2da771f44a",
+      "words": 3703,
+      "eligible": 3410,
+      "marked": false
+    },
+    {
+      "id": "wiki-corovic-6311a7641a38",
+      "words": 3597,
+      "eligible": 3271,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-e30183913031",
+      "words": 2134,
+      "eligible": 1916,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226241",
+      "words": 4456,
+      "eligible": 4146,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-f9b979e3135e",
+      "words": 3562,
+      "eligible": 3222,
+      "marked": false
+    },
+    {
+      "id": "wiki-corovic-98b5b5a78416",
+      "words": 3248,
+      "eligible": 2953,
+      "marked": false
+    },
+    {
+      "id": "wiki-cipiko-c9117d33c06f",
+      "words": 1226,
+      "eligible": 1109,
+      "marked": false
+    },
+    {
+      "id": "matavulj-528226267",
+      "words": 3799,
+      "eligible": 3545,
+      "marked": false
+    },
+    {
+      "id": "wiki-domanovic-edf18471d7d6",
+      "words": 3299,
+      "eligible": 3013,
+      "marked": false
+    },
+    {
+      "id": "wiki-corovic-ea698e5be431",
+      "words": 2982,
+      "eligible": 2733,
+      "marked": false
+    }
+  ],
+  "note": "All original Unicode offsets, canonical forms, letter counts and eligibility flags exactly equal accepted V2.1. All fitted feature/structural counts identical before any similarity or author aggregation."
+}

@@ -1,10 +1,14 @@
 {
   "status": "PASS",
-  "author_profile_aggregations_verified": 708,
-  "author_and_volume_pair_cells_verified": 30798,
-  "author_stability_cells_checked": 30798,
-  "high_confidence_works": 127,
-  "high_confidence_metric_views": 9,
+  "author_profile_aggregations_verified": 1008,
+  "author_and_volume_pair_cells_verified": 62748,
+  "author_stability_cells_checked": 62748,
+  "control_sizes": {
+    "high-confidence": 161,
+    "length-only": 177,
+    "source-quality-only": 336
+  },
+  "metric_views_per_control": 9,
   "exact_source_locators_verified": 16,
-  "source_input_sha256": "f6b9d7710aeae9fc545e4b9ab6a182dd72822d455fc953840bbd0de1c3417764"
+  "source_input_sha256": "7e72f33b11d51be179f65e400ad11c05f74ba760fae746dfc2aa404b78db9f78"
 }

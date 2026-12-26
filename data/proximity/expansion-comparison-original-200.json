@@ -1,0 +1,73 @@
+{
+  "accepted_corpus": "stilus-proximity-2.1-mark-aware",
+  "expanded_corpus": "stilus-proximity-2.2-expansion-mark-aware",
+  "accepted_works": 200,
+  "expanded_works": 378,
+  "original_source_hashes_equal": true,
+  "note": "Both candidate sets restricted to original 200 for comparison, but the expanded profiles use the full 378-work fit/new features. Score differences are corpus-fit effects, not source changes or evidence of methodological improvement.",
+  "metrics": {
+    "combined": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.007221344115034937,
+      "max_absolute_score_change": 0.0866266070690358,
+      "same_first_neighbor_sets_within_200": 178,
+      "mean_top5_jaccard_within_200": 0.8695238095238094
+    },
+    "combined_no_vocabulary": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.01018210063902731,
+      "max_absolute_score_change": 0.13625909199264707,
+      "same_first_neighbor_sets_within_200": 182,
+      "mean_top5_jaccard_within_200": 0.8588095238095238
+    },
+    "vocabulary": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.009371899674148297,
+      "max_absolute_score_change": 0.055574525556958854,
+      "same_first_neighbor_sets_within_200": 171,
+      "mean_top5_jaccard_within_200": 0.7997619047619047
+    },
+    "burrows_delta": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.10534293267615,
+      "max_absolute_score_change": 0.21215858403075427,
+      "same_first_neighbor_sets_within_200": 178,
+      "mean_top5_jaccard_within_200": 0.834345238095238
+    },
+    "phrases": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.020897496631278,
+      "max_absolute_score_change": 0.33905571549234714,
+      "same_first_neighbor_sets_within_200": 164,
+      "mean_top5_jaccard_within_200": 0.8235714285714285
+    },
+    "sentences": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 1.2946093108757163e-16,
+      "max_absolute_score_change": 3.885780586188048e-15,
+      "same_first_neighbor_sets_within_200": 200,
+      "mean_top5_jaccard_within_200": 1.0
+    },
+    "dialogue": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.0,
+      "max_absolute_score_change": 0.0,
+      "same_first_neighbor_sets_within_200": 200,
+      "mean_top5_jaccard_within_200": 1.0
+    },
+    "punctuation": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.027679477937231245,
+      "max_absolute_score_change": 0.1760664532225985,
+      "same_first_neighbor_sets_within_200": 177,
+      "mean_top5_jaccard_within_200": 0.8373809523809524
+    },
+    "characters": {
+      "same_200_pair_count": 19900,
+      "mean_absolute_score_change": 0.0003684699656389703,
+      "max_absolute_score_change": 0.008635295552759326,
+      "same_first_neighbor_sets_within_200": 197,
+      "mean_top5_jaccard_within_200": 0.9688095238095238
+    }
+  }
+}

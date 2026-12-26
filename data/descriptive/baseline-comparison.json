@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "old_works": 200,
+  "new_works": 178,
+  "total_works": 378,
+  "old_all_words": 4656280,
+  "new_all_words": 1278682,
+  "all_words": 5934962,
+  "old_work_text_hashes_unchanged": true,
+  "old_work_metrics_and_counts_unchanged": true,
+  "old_work_complete_lexicon_files_byte_identical": true,
+  "old_work_common_phrase_counts_first_offsets_unchanged": true,
+  "old_work_anchored_example_contexts_unchanged": true,
+  "note": "Global phrase candidate union is recalculated for expanded corpus; membership and corpus DF can change. This is an expanded corpus, not a replacement of the 200-work release."
+}
