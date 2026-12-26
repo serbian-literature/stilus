@@ -1,0 +1,26 @@
+/* Stilus: existing Theoria artwork crop, consistent card and split inspector. */
+:root{--stilus-art:url("/theoria/art/design/gallery/milovanovic-hilandar.jpg");--stilus-gold:#89691b}
+.work-card,.measure-card,.about-card,.srk-evidence{position:relative;overflow:hidden}
+.work-card::before,.measure-card::before,.about-card::before,.srk-evidence::before{content:"";display:block;position:absolute;inset:0 0 auto;height:8px;background:#b58a21 var(--stilus-art) center 52%/cover;pointer-events:none}
+.work-card,.measure-card,.about-card,.srk-evidence{padding-top:22px}
+.work-card:focus-within,.measure-card:focus-within{outline:2px solid var(--stilus-gold);outline-offset:2px}
+.work-card h3 a,.measure-card h3 a{text-decoration:none;color:inherit}
+.work-card h3 a::after,.measure-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.work-card:has(h3 a),.measure-card:has(h3 a){cursor:pointer}
+.measure-search{display:grid;gap:6px;margin:18px 0 29px;font-weight:600}
+.measure-search input{width:100%;padding:12px 15px;font:inherit;border:1px solid var(--line);background:var(--white);border-radius:4px}
+.measure-group{margin:34px 0}.measure-group>h2{margin:0 0 14px;color:var(--stilus-gold);font-size:1.65rem}
+.measure-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.measure-card{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:22px 17px 16px;box-shadow:var(--shadow);min-width:0;margin:0}
+.measure-card h3{margin:0 0 7px;font-size:1.1rem;line-height:1.45}.measure-card p{margin:0;font-size:.95rem;line-height:1.6}.measure-card:hover{border-color:#b69847;background:#fbf9f2}
+.source-collections{columns:2;column-gap:30px;list-style:none;padding-left:0!important}.source-collections li{margin:6px 0}
+#srk-main{display:block;min-width:0}#srk-main.has-split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:start}
+.srk-main-left{min-width:0}#srk-detail[hidden]{display:none}#srk-detail{min-width:0;position:sticky;top:18px;max-height:calc(100dvh - 36px);overflow:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;border-left:1px solid #d7cfbc;padding:0 0 0 18px}
+#srk-detail .srk-detail{margin:0;padding:0;border:0;background:transparent}#srk-detail .srk-bar{position:sticky;top:0;padding:8px 0;background:#fffdf8;z-index:2}
+#srk-detail .srk-evidence{margin:12px 0;padding:22px 12px 12px;background:#fffdf8;border:1px solid #d7cfbc;border-radius:4px}
+#srk-detail blockquote{margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}#srk-detail .srk-details{margin:16px 0}
+#srk-detail a{overflow-wrap:anywhere}.srk-table-scroll{max-width:100%;overflow-x:auto}
+@media(max-width:930px){.measure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#srk-main.has-split{grid-template-columns:minmax(0,1fr)}#srk-detail{position:fixed;inset:auto 0 0;z-index:30;max-height:min(70dvh,680px);padding:12px 16px max(16px,env(safe-area-inset-bottom));background:#fffdf8;border:1px solid #d7cfbc;border-radius:12px 12px 0 0;box-shadow:0 -6px 30px #0002;scrollbar-gutter:stable}#srk-detail .srk-bar{padding:6px 0}}
+@media(max-width:560px){.measure-grid{grid-template-columns:1fr}.source-collections{columns:1}.measure-card{padding:20px 14px 14px}}
+#current-method .panel{position:relative;overflow:hidden;padding-top:22px}#current-method .panel::before{content:"";position:absolute;inset:0 0 auto;height:8px;background:#b58a21 var(--stilus-art) center 52%/cover;pointer-events:none}
+.corpus-summary-link{display:block;margin:18px 0 22px;padding:15px 20px;color:#fff!important;background:#89691b;text-decoration:none;border-radius:4px;line-height:1.4}.corpus-summary-link strong{font-size:1.35rem}.corpus-summary-link span{float:right}.analysis-scope{margin:23px 0 7px}

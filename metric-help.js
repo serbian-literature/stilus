@@ -40,5 +40,47 @@ function describe(id,lang,reg,options={}){let result=basic[id],x=String(id||'');
  if(!result&&x.startsWith('constructions:')){const form=reg?.label||options.label||x.split(':')[1],gap=reg?.max_gap_words;result=[`Број кандидата за конструкцију „${form}“${Number.isFinite(gap)?', уз највише '+gap+' уметнутих речи':''}. Учесталост на 1.000 речи олакшава поређење; није потврђена синтаксичка анализа.`,`Number of candidate instances of “${form}”${Number.isFinite(gap)?', with at most '+gap+' intervening words':''}. Rate per 1,000 words improves comparisons; this is not validated syntactic parsing.`]}
  return translation(lang,...(result||['За ову меру није документована посебна интерпретација.','No separate interpretation is documented for this measure.']))}
 function direction(id,lang,graphMode){const distance=(id==='network:reference'||id==='network:group_similarity')&&graphMode==='burrows_delta';return translation(lang,distance?'Мања вредност значи већу близину; растуће ређање даје најближе на врху.':'Већа вредност значи више мерене особине; растуће ређање показује најмање вредности.',distance?'Lower means closer; ascending order shows the nearest first.':'Higher means more of the measured feature; ascending order shows the smallest values.')}
-g.StilusMetricHelp={mark,describe,direction,punctuation};
+
+const plain={
+word_count:['Сортирано по укупном броју речи, опадајуће.','Sorted by total word count, descending.'],
+distinct_words:['Колико различитих написаних облика има у тексту. „Књига” и „књиге” броје се засебно.','How many different written forms appear. Different inflections count separately.'],
+hapax_count:['Број облика који се јављају само једном.','Number of forms that occur only once.'],
+hapax_token_share:['Проценат свих речи које се јављају само једном.','Percentage of all words that occur only once.'],
+hapax_type_share:['Проценат различитих облика који се јављају само једном.','Percentage of different forms that occur only once.'],
+mean_word_letters:['Просечан број слова по речи.','Average number of letters per word.'],
+mtld_072:['Колико речи у просеку прође пре него што удео различитих облика падне испод 72%. Виша вредност значи мање понављања.','Average stretch of text before the share of different forms drops below 72%. Higher means less repetition.'],
+hdd_42:['Колико различитих облика очекујемо у насумично изабране 42 речи, као удео тог узорка.','Expected share of different forms in a random sample of 42 words.'],
+sentence_count:['Број аутоматски препознатих реченица.','Number of automatically detected sentences.'],
+sentence_adjacent_mad:['За колико речи се у просеку разликују две суседне реченице.','Average difference in word count between consecutive sentences.'],
+sentence_alternation_share:['Колико често се смењују кратка (до 10 речи) и дуга (31 реч или више) реченица.','How often a short sentence (up to 10 words) alternates with a long one (31 or more).'],
+paragraph_count:['Број пасуса који садрже речи.','Number of paragraphs containing words.'],
+source_paragraph_count:['Број свих пасуса у извору, укључујући оне без речи.','Number of all source paragraphs, including those without words.'],
+dialogue_candidate_words:['Број речи у деловима који по наводницима или цртама личе на управни говор.','Words in passages that appear to be direct speech from quotation marks or dashes.'],
+dialogue_candidate_share:['Проценат речи у деловима који по наводницима или цртама личе на управни говор.','Percentage of words in passages that appear to be direct speech from quotation marks or dashes.'],
+dialogue_candidate_runs:['Број делова који по наводницима или цртама личе на управни говор.','Number of passages that appear to be direct speech from quotation marks or dashes.'],
+dialogue_run_mean:['Просечан број речи у могућој реплици.','Average words per possible speech passage.'],
+dialogue_run_median:['Дужина могуће реплике: половина је краћа, половина дужа.','Middle length of possible speech passages: half are shorter and half longer.'],
+quote_candidate_runs:['Број делова текста између парова наводника. То могу бити и цитати.','Number of passages between pairs of quotation marks, including possible quotations.'],
+dash_candidate_runs:['Број пасуса који почињу цртом.','Number of paragraphs beginning with a dash.'],
+adjacent_dash_paragraphs:['Број суседних пасуса који почињу цртом.','Number of consecutive paragraphs beginning with a dash.'],
+lemmas_distinct:['Број различитих речи у основном облику. Ова мера још није поуздано израчуната.','Number of distinct dictionary forms. This measure is not yet reliably calculated.'],
+syntax_subordinate_density:['Удео зависних реченица. Ова мера још није поуздано израчуната.','Share of subordinate clauses. This measure is not yet reliably calculated.'],
+'word:selected':['Број појава изабраног облика речи.','Number of occurrences of the chosen word form.'],
+'phrase:selected':['Број појава изабраног низа суседних речи.','Number of occurrences of the chosen sequence of consecutive words.'],
+'network:degree':['Број других дела или писаца повезаних према изабраном прагу сличности.','Number of other works or authors linked at the chosen similarity threshold.'],
+'network:reference':['Сличност са делом или писцем који сте изабрали.','Similarity to the work or author you selected.'],
+'network:group_similarity':['Просечна сличност са члановима изабране групе, без поређења са самим собом.','Average similarity to members of the selected group, excluding self-comparison.'],
+'network:stability':['Колико често иста два писца или дела остају у истој групи кад се анализа понови на узорцима.','How often two authors or works remain grouped together when the analysis is repeated on samples.']
+};
+function simpleDescribe(id,lang,reg,options={}){
+ const k=String(id||'');let p=plain[k];
+ if(!p&&k.startsWith('mattr_')){const n=k.split('_')[1];p=[`Просечан удео различитих облика у деловима текста од по ${n} речи.`,`Average share of different forms in successive ${n}-word segments.`]}
+ if(!p&&k.startsWith('sentence_hist:')){const n=k.split(':')[1];p=[`Проценат реченица које имају ${n} речи.`,`Percentage of sentences containing ${n} words.`]}
+ if(!p&&/^(sentence|paragraph)_(mean|median|sd|q1|q3|p90)$/.test(k)){const [kind,type]=k.split('_'),sr=kind==='sentence'?'реченица':'пасус',gen=kind==='sentence'?'реченице':'пасуси',en=kind==='sentence'?'sentence':'paragraph',dat=kind==='sentence'?'реченици':'пасусу';p={mean:[`Просечан број речи по ${dat}.`,`Average words per ${en}.`],median:[`Средња дужина: половина је краћа, половина дужа.`,`Middle length: half are shorter, half longer.`],sd:[`Колико се дужине међусобно разликују. Већа вредност значи неуједначенију дужину.`,`How much lengths vary. Higher means greater variation.`],q1:[`Број речи испод којег је око четвртине ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly a quarter of ${en}s fall.`],q3:[`Број речи испод којег су око три четвртине ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly three quarters of ${en}s fall.`],p90:[`Број речи испод којег је око 90% ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly 90% of ${en}s fall.`]}[type]}
+ if(!p&&k.startsWith('punctuation:')){const m=k.split(':')[1];if(m==='total')p=['Број свих основних знакова интерпункције, без двоструког бројања.','Count of all base punctuation marks, without double counting.'];else if(m==='period_and_comma')p=['Збир тачака и запета, а не знак „;”.','Sum of periods and commas, not the semicolon.'];else if(m==='ellipsis')p=['Број тротачака (… или три и више тачака).','Count of ellipses (… or three or more dots).'];else if(m==='multiple_punctuation_runs')p=['Број низова попут ?!, !! или …; сваки низ броји се једном.','Count of runs such as ?!, !! or …; each run counts once.'];else p=[`Број појава знака: ${mark(m,'sr-Cyrl')}.`,`Occurrences of: ${mark(m,'en')}.`]}
+ if(!p&&k.startsWith('conjunctions:')){const f=reg?.form||options.label||k.split(':')[1];p=[`Број аутоматски препознатих појава облика „${f}”. Облик не мора увек бити везник.`,`Automatically detected occurrences of “${f}”. The form is not always a conjunction.`]}
+ if(!p&&k.startsWith('constructions:')){const f=reg?.label||options.label||k.split(':')[1];p=[`Број аутоматски препознатих примера конструкције „${f}”.`,`Automatically detected matches for “${f}”.`]}
+ return p?translation(lang,...p):describe(k,lang,reg,options)
+}
+g.StilusMetricHelp={mark,describe:simpleDescribe,direction,punctuation};
 })(typeof window!=='undefined'?window:globalThis);

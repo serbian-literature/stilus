@@ -25,6 +25,18 @@ function layout(g,W=1100,H=720){
  }
  return {nodes,edges,map,groups,W,H};
 }
+// Focused layout: one selected author/work at centre, direct neighbours in inner
+// rings, other nodes outside. Rings express adjacency, not numerical distance.
+function centeredLayout(home,id){
+ if(!home?.map.has(id))return home;
+ const {W,H,groups}=home,ns=home.nodes.map(n=>({...n})),map=new Map(ns.map(n=>[n.id,n])),focus=map.get(id),near=new Set();
+ for(const e of home.edges){if(e.source===id)near.add(e.target);else if(e.target===id)near.add(e.source)}
+ focus.x=W/2;focus.y=H/2;
+ const linked=ns.filter(n=>near.has(n.id)).sort((a,b)=>String(a.label).localeCompare(String(b.label),'sr')),other=ns.filter(n=>n.id!==id&&!near.has(n.id)).sort((a,b)=>String(group(a,'combined')).localeCompare(String(group(b,'combined')),'sr',{numeric:true})||String(a.label).localeCompare(String(b.label),'sr'));
+ function ring(nodes,inner,outer,maxPerRing){const count=Math.max(1,Math.ceil(nodes.length/maxPerRing));for(let r=0;r<count;r++){const slice=nodes.slice(r*maxPerRing,(r+1)*maxPerRing),radius=count===1?(inner+outer)/2:inner+(outer-inner)*r/(count-1);slice.forEach((n,i)=>{const a=2*Math.PI*i/slice.length-Math.PI/2+r*.27;n.x=W/2+radius*Math.cos(a)*(W/H*.86);n.y=H/2+radius*Math.sin(a)})}}
+ const z=Math.min(W,H);ring(linked,z*.13,z*.29,Math.max(14,Math.floor(linked.length/3)));ring(other,z*.34,z*.45,Math.max(28,Math.ceil(other.length/3)));
+ const edges=home.edges.map(e=>({...e,a:map.get(e.source),b:map.get(e.target)}));return {nodes:ns,edges,map,groups,W,H,focusId:id}
+}
 class CanvasGraph{
  constructor(canvas,{onNode=()=>{},onEdge=()=>{},onClear=()=>{},label=n=>n.label,edgeText=e=>String(e.score)}={}){
   this.canvas=canvas;this.ctx=canvas.getContext('2d');this.onNode=onNode;this.onEdge=onEdge;this.onClear=onClear;this.label=label;this.edgeText=edgeText;this.zoom=1;this.panX=0;this.panY=0;this.hover=null;this.selectedNode=null;this.selectedEdge=null;this.points=new Map();this.drag=null;this.hit=[];this.bound=[];
@@ -37,10 +49,10 @@ class CanvasGraph{
  }
  listen(type,fn,opt){this.canvas.addEventListener(type,fn,opt);this.bound.push([type,fn,opt]);}
  destroy(){this.observer?.disconnect();if(!this.observer)root.removeEventListener('resize',this.resize);for(const [type,fn,opt]of this.bound)this.canvas.removeEventListener(type,fn,opt);}
- setGraph(g){this.graph=g;this.layout=layout(g);this.selectedNode=null;this.selectedEdge=null;this.hover=null;this.reset();return this.layout.groups.map((name,i)=>({name,colour:COLORS[i%COLORS.length]}));}
+ setGraph(g){this.graph=g;this.layout=layout(g);this.homeLayout=this.layout;this.selectedNode=null;this.selectedEdge=null;this.hover=null;this.reset();return this.layout.groups.map((name,i)=>({name,colour:COLORS[i%COLORS.length]}));}
  setSelection(nodeId=null,edgeId=null){this.selectedNode=nodeId;this.selectedEdge=edgeId;this.draw();}
- centerOn(id){const n=this.layout?.map.get(id);if(!n)return;const z=this.fitScale()*this.zoom;this.panX=-(n.x-this.layout.W/2)*z;this.panY=-(n.y-this.layout.H/2)*z;this.setSelection(id,null)}
- reset(){this.zoom=1;this.panX=0;this.panY=0;this.draw();}
+ centerOn(id){if(!this.homeLayout?.map.has(id))return;this.layout=centeredLayout(this.homeLayout,id);this.zoom=1;this.panX=0;this.panY=0;this.setSelection(id,null)}
+ reset(){if(this.homeLayout)this.layout=this.homeLayout;this.zoom=1;this.panX=0;this.panY=0;this.draw();}
  fitScale(){return this.layout?Math.max(.01,Math.min(this.width/this.layout.W,this.height/this.layout.H)*.94):1;}
  transform(n){const z=this.fitScale()*this.zoom;return {x:this.width/2+(n.x-this.layout.W/2)*z+this.panX,y:this.height/2+(n.y-this.layout.H/2)*z+this.panY};}
  zoomAt(f,p={x:this.width/2,y:this.height/2}){const old=this.zoom;this.zoom=clamp(old*f,.55,8);let r=this.zoom/old;this.panX=(this.panX-(p.x-this.width/2))*r+(p.x-this.width/2);this.panY=(this.panY-(p.y-this.height/2))*r+(p.y-this.height/2);this.draw();}
@@ -66,6 +78,6 @@ class CanvasGraph{
   for(const n of view.nodes){let on=neighbors.has(n.id)||n.id===hoverNode,show=on||view.nodes.length<=15||this.zoom>=3;if(!show||active&&!on)continue;let p=this.transform(n);if(p.x<-40||p.x>this.width||p.y<-15||p.y>this.height+15)continue;const label=this.label(n),txt=label.length>34?label.slice(0,32)+'…':label;ctx.font=(on?'600 ':'400 ')+'12px system-ui,sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';ctx.lineWidth=3;ctx.strokeStyle='rgba(252,250,244,.96)';ctx.strokeText(txt,p.x+10,p.y);ctx.fillStyle='#413b2a';ctx.fillText(txt,p.x+10,p.y);}
  }
 }
-root.StilusCanvas={CanvasGraph,layout,COLORS,group,groupsFor};
+root.StilusCanvas={CanvasGraph,layout,centeredLayout,COLORS,group,groupsFor};
 })(typeof globalThis==='object'?globalThis:this);
 
