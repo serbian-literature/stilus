@@ -42,7 +42,7 @@ function describe(id,lang,reg,options={}){let result=basic[id],x=String(id||'');
 function direction(id,lang,graphMode){const distance=(id==='network:reference'||id==='network:group_similarity')&&graphMode==='burrows_delta';return translation(lang,distance?'Мања вредност значи већу близину; растуће ређање даје најближе на врху.':'Већа вредност значи више мерене особине; растуће ређање показује најмање вредности.',distance?'Lower means closer; ascending order shows the nearest first.':'Higher means more of the measured feature; ascending order shows the smallest values.')}
 
 const plain={
-word_count:['Сортирано по укупном броју речи, опадајуће.','Sorted by total word count, descending.'],
+word_count:['Укупан број речи у анализираном тексту.','Total number of words in the analysed text.'],
 distinct_words:['Колико различитих написаних облика има у тексту. „Књига” и „књиге” броје се засебно.','How many different written forms appear. Different inflections count separately.'],
 hapax_count:['Број облика који се јављају само једном.','Number of forms that occur only once.'],
 hapax_token_share:['Проценат свих речи које се јављају само једном.','Percentage of all words that occur only once.'],
@@ -76,11 +76,37 @@ function simpleDescribe(id,lang,reg,options={}){
  const k=String(id||'');let p=plain[k];
  if(!p&&k.startsWith('mattr_')){const n=k.split('_')[1];p=[`Просечан удео различитих облика у деловима текста од по ${n} речи.`,`Average share of different forms in successive ${n}-word segments.`]}
  if(!p&&k.startsWith('sentence_hist:')){const n=k.split(':')[1];p=[`Проценат реченица које имају ${n} речи.`,`Percentage of sentences containing ${n} words.`]}
- if(!p&&/^(sentence|paragraph)_(mean|median|sd|q1|q3|p90)$/.test(k)){const [kind,type]=k.split('_'),sr=kind==='sentence'?'реченица':'пасус',gen=kind==='sentence'?'реченице':'пасуси',en=kind==='sentence'?'sentence':'paragraph',dat=kind==='sentence'?'реченици':'пасусу';p={mean:[`Просечан број речи по ${dat}.`,`Average words per ${en}.`],median:[`Средња дужина: половина је краћа, половина дужа.`,`Middle length: half are shorter, half longer.`],sd:[`Колико се дужине међусобно разликују. Већа вредност значи неуједначенију дужину.`,`How much lengths vary. Higher means greater variation.`],q1:[`Број речи испод којег је око четвртине ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly a quarter of ${en}s fall.`],q3:[`Број речи испод којег су око три четвртине ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly three quarters of ${en}s fall.`],p90:[`Број речи испод којег је око 90% ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly 90% of ${en}s fall.`]}[type]}
+ if(!p&&/^(sentence|paragraph)_(mean|median|sd|q1|q3|p90)$/.test(k)){const [kind,type]=k.split('_'),sr=kind==='sentence'?'реченица':'пасус',gen=kind==='sentence'?'реченице':'пасуси',en=kind==='sentence'?'sentence':'paragraph',dat=kind==='sentence'?'реченици':'пасусу';p={mean:[`Просечан број речи у ${dat}.`,`Average words per ${en}.`],median:[`Средња дужина: половина је краћа, половина дужа.`,`Middle length: half are shorter, half longer.`],sd:[`Колико се дужине међусобно разликују. Већа вредност значи неуједначенију дужину.`,`How much lengths vary. Higher means greater variation.`],q1:[`Број речи испод којег је око четвртине ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly a quarter of ${en}s fall.`],q3:[`Број речи испод којег су око три четвртине ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly three quarters of ${en}s fall.`],p90:[`Број речи испод којег је око 90% ${kind==='sentence'?'реченица':'пасуса'}.`,`Word count below which roughly 90% of ${en}s fall.`]}[type]}
  if(!p&&k.startsWith('punctuation:')){const m=k.split(':')[1];if(m==='total')p=['Број свих основних знакова интерпункције, без двоструког бројања.','Count of all base punctuation marks, without double counting.'];else if(m==='period_and_comma')p=['Збир тачака и запета, а не знак „;”.','Sum of periods and commas, not the semicolon.'];else if(m==='ellipsis')p=['Број тротачака (… или три и више тачака).','Count of ellipses (… or three or more dots).'];else if(m==='multiple_punctuation_runs')p=['Број низова попут ?!, !! или …; сваки низ броји се једном.','Count of runs such as ?!, !! or …; each run counts once.'];else p=[`Број појава знака: ${mark(m,'sr-Cyrl')}.`,`Occurrences of: ${mark(m,'en')}.`]}
  if(!p&&k.startsWith('conjunctions:')){const f=reg?.form||options.label||k.split(':')[1];p=[`Број аутоматски препознатих појава облика „${f}”. Облик не мора увек бити везник.`,`Automatically detected occurrences of “${f}”. The form is not always a conjunction.`]}
  if(!p&&k.startsWith('constructions:')){const f=reg?.label||options.label||k.split(':')[1];p=[`Број аутоматски препознатих примера конструкције „${f}”.`,`Automatically detected matches for “${f}”.`]}
  return p?translation(lang,...p):describe(k,lang,reg,options)
 }
-g.StilusMetricHelp={mark,describe:simpleDescribe,direction,punctuation};
+
+const graphPlain={
+ combined:['Пондерисани просек мера сличности.','Weighted average of the similarity measures.'],
+ combined_no_vocabulary:['Пондерисани просек осталих мера сличности.','Weighted average of the other similarity measures.'],
+ burrows_delta:['Просечно апсолутно одступање стандардизованих учесталости честих речи.','Mean absolute difference of standardised frequent-word frequencies.'],
+ vocabulary:['Сличност учесталости изабраних честих речи.','Similarity in frequencies of selected common words.'],
+ phrases:['Сличност учесталости низова суседних речи.','Similarity in frequencies of consecutive word sequences.'],
+ characters:['Сличност учесталости низова слова.','Similarity in frequencies of character sequences.'],
+ sentences:['Сличност расподела броја речи у реченици.','Similarity of distributions of words per sentence.'],
+ dialogue:['Сличност образаца могућег управног говора према наводницима и цртама.','Similarity of candidate speech patterns from quotation marks and dashes.'],
+ punctuation:['Сличност учесталости знакова интерпункције.','Similarity in frequencies of punctuation marks.'],
+ dispersion:['Просечно стандардно одступање учесталости речи међу делима писца.','Mean standard deviation of word frequencies across an author’s works.'],
+ stability:['Удео поновљених анализа у којима је веза стабилна.','Share of repeated analyses in which the link remains stable.']
+};
+function define(id,lang,reg){const k=String(id||'');if(k.startsWith('graph:'))return graphPlain[k.slice(6)]?translation(lang,...graphPlain[k.slice(6)]):simpleDescribe(k,lang,reg);
+ const aliases={mean_sentence:'sentence_mean',median_sentence:'sentence_median',sentences:'sentence_count',mean_word:'mean_word_letters',characters:'word_count'};
+ if(k==='characters')return translation(lang,'Број знакова у анализираном тексту.','Number of characters in the analysed text.');
+ return simpleDescribe(aliases[k]||k,lang,reg)
+}
+const safe=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function markup(label,id,lang,reg){const d=define(id,lang,reg);return d?'<button type="button" class="sl-metric-def" data-definition="'+safe(d)+'" aria-label="'+safe(label+': '+d)+'">'+safe(label)+'</button>':safe(label)}
+if(typeof document!=='undefined'){
+ let target,tip;function hide(){if(tip)tip.hidden=true;target=null}
+ function show(el){if(!el?.dataset.definition)return;target=el;if(!tip){tip=document.createElement('div');tip.id='sl-metric-definition';tip.className='sl-metric-tooltip';tip.setAttribute('role','tooltip');document.body.append(tip)}tip.textContent=el.dataset.definition;tip.hidden=false;el.setAttribute('aria-describedby',tip.id);const r=el.getBoundingClientRect(),t=tip.getBoundingClientRect();tip.style.left=Math.max(6,Math.min(innerWidth-t.width-6,r.left))+'px';tip.style.top=(r.top>=t.height+12?r.top-t.height-7:Math.min(innerHeight-t.height-6,r.bottom+7))+'px'}
+ document.addEventListener('pointerover',e=>{const el=e.target.closest?.('.sl-metric-def');if(el)show(el)});document.addEventListener('pointerout',e=>{if(e.target.closest?.('.sl-metric-def')&&!e.relatedTarget?.closest?.('.sl-metric-def')&&document.activeElement!==target)hide()});document.addEventListener('focusin',e=>{if(e.target.matches?.('.sl-metric-def'))show(e.target)});document.addEventListener('focusout',e=>{if(e.target===target)hide()});document.addEventListener('click',e=>{const el=e.target.closest?.('.sl-metric-def');if(el){e.stopPropagation();show(el)}else if(target)hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});addEventListener('scroll',()=>{if(target)hide()},{passive:true,capture:true});addEventListener('resize',hide);
+}
+g.StilusMetricHelp={mark,describe:define,markup,direction,punctuation};
 })(typeof window!=='undefined'?window:globalThis);
