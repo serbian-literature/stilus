@@ -1,0 +1,433 @@
+{
+ "new_forms": 2341,
+ "dictionary_total": 24846,
+ "previous_exact_witness_hashes_verified": 12014,
+ "new_Gens": [
+  [
+   "vuk-3-015",
+   "33faab9bc6089b4fa1473303c67072a8750d74a3a35d99c38934cb8755bfd8a9",
+   764
+  ],
+  [
+   "sima-1837-026",
+   "d40535d6b7eacba9bcc4bfd4601fb0367dee920e45a0630af420b34fadc3236d",
+   355
+  ],
+  [
+   "sima-1837-081",
+   "e72d616e890a55ed454a0f573006cbf84d790a337ccaa97a3f9a0d0b3f0889aa",
+   642
+  ],
+  [
+   "mh-1-007",
+   "864c3302e3d211b202c6a9a3aa83084ea0070a8bf2986d4bfdd280a4594da628",
+   466
+  ],
+  [
+   "sima-1837-091",
+   "b2ff84b6aaa2506e21c20c498d9530fa77927a48b12660490bf1b2f9e743ccd8",
+   617
+  ],
+  [
+   "sima-1837-057",
+   "e33272872e7937653a2cb97f3dcfa5478e77a64e7376ca8f7ceb94e459fd6d0e",
+   139
+  ],
+  [
+   "sima-1837-094",
+   "9d44c3eee6988dd48a1687f9b00d87685ac67fa09d3ff8bf954d4fec4b1f95ea",
+   1473
+  ],
+  [
+   "sima-1837-075",
+   "12cc8dd5cf941c090e4a00be81e43fbc7c2d1c3b0c8cb2447c751506a10ff8ef",
+   525
+  ],
+  [
+   "sima-1837-068",
+   "391b7450598c8dde2f5c9c53e78789fdd08439db89d03cb8c8cc5d41f53bdb82",
+   964
+  ],
+  [
+   "mh-1-035",
+   "de2eede952aa38b581479c515ccc9a3e5feaf37e705e525c9f70183c0c1e28c3",
+   1066
+  ],
+  [
+   "mh-1-029",
+   "cc6970971a1e954a7ed860131327782668ae33d2f267a5c3c260f7ed0a5177d1",
+   819
+  ],
+  [
+   "er-1925-155",
+   "52638c830db57dbe27da149a494bf10f8151baa341e545635e71764b6892329d",
+   191
+  ],
+  [
+   "er-1925-018",
+   "40a5dd5bc724af8f87348f10544053c5e560a952b36cc0684347eda68750d4ef",
+   303
+  ],
+  [
+   "er-1925-134",
+   "84de0528d4cff7251e67e2c63b7b0452cf876338f6d393b6702ae244c6caa6c1",
+   444
+  ],
+  [
+   "er-1925-088",
+   "310318bb92b40760b9ad26d0616cf39d86df4cd02107887ba13e9f3b9941451c",
+   331
+  ],
+  [
+   "er-1925-098",
+   "52710d1777c262e561ebbe8b261b031cd4cc57929361d3ec77c7f92a4f2fd284",
+   385
+  ],
+  [
+   "mh-1-030",
+   "6317854cbc339dea7f6c9159612b09209a659ade39a5eb81e8f9469c560f1cf4",
+   701
+  ],
+  [
+   "mh-1-067",
+   "565019f03a85fc6d7012e6ec3dbfacc5637b87526bca7ad94589e06fb4c80ef9",
+   245
+  ],
+  [
+   "mh-1-001",
+   "7fad23b98ddcd4eb2d28fed5ca289fb86cf5e49f360c75ce6c0bc845c481ca0a",
+   320
+  ],
+  [
+   "mh-1-027",
+   "9dcebbf267bbca659361e6a7d6a22570e01fc3800cc5f3cf9031d13b141ff31d",
+   235
+  ],
+  [
+   "er-1925-092",
+   "f7dd3bdcba8b41b9c24c57a3a2b06c41a76a6d0b63194346e0c082d2889ff901",
+   284
+  ],
+  [
+   "er-1925-188",
+   "15eee742ce71c9089a9f92cb5df3c0c29ee184ccd51d8c4924f4d7558bbea68d",
+   763
+  ],
+  [
+   "er-1925-021",
+   "3c4afaf653751168f643905ec6047fa74ea4810be98ef2cc6b000ac529ba1234",
+   267
+  ],
+  [
+   "er-1925-053",
+   "07265d2cb353f7d97de25a405e5a7a45c0a669f6ac68357eece9421ba5f0ec8c",
+   151
+  ],
+  [
+   "er-1925-075",
+   "6d7925721a4bc9c25db4b2cc5d5c0c40391b723ce4f8f812a2ea07912ce55b82",
+   238
+  ],
+  [
+   "er-1925-082",
+   "6bf352a88f73e1a1bfa3a343e510323a12bde81d49d680a01f5745ddbe5ae6f1",
+   256
+  ],
+  [
+   "er-1925-086",
+   "f5d964ba63e936853506619179b799525466bf79e8adcb3ff4281cdb2481d15d",
+   306
+  ],
+  [
+   "er-1925-099",
+   "fcab8754e601ad0ab822c30195f7c218c3b72c3e25a8a78999d393cc442b25c2",
+   305
+  ],
+  [
+   "er-1925-204",
+   "899fa0f6ce130150e13f753d361451bda011c26a697696dfdfc6c7a74d835dc3",
+   217
+  ],
+  [
+   "er-1925-140",
+   "dcb10e4f958994f276551b8cc33181d8a3681fb56aec54faf925b25942c78288",
+   281
+  ],
+  [
+   "er-1925-115",
+   "d2de8d3948a2869f58dba997bbb41529724ea90e2d6f25d65c867d747d56b24c",
+   293
+  ],
+  [
+   "er-1925-126",
+   "2f792426d53e528ecec3bd6f92121eb63124f7e7139ba2357555aae03dc3a8ec",
+   474
+  ],
+  [
+   "mh-2-016",
+   "0e5b3cc3466c5329c8f48cba6b46d2bbb5561ebc4e1565ee5c84a6674e801c0b",
+   157
+  ],
+  [
+   "mh-1-047",
+   "eb2010cc3a37f664271f22b25133357a5fae1086f2408ab50782fff42345ebfd",
+   614
+  ],
+  [
+   "mh-2-035",
+   "66ff11b3149136fc8221793afe4f241007bfd7c7b335309f1b01e82874ffe73b",
+   732
+  ],
+  [
+   "hormann-1889-070",
+   "175f2c2a0039c32ad03f8f8b0aa382d3c99703f0060dcc68ad8dff5ed5bff82e",
+   912
+  ],
+  [
+   "er-1925-123",
+   "19e07780b6b3c0c4aeedaf8bd96cffd70fe73559402fab34a96ee578ab680e10",
+   576
+  ],
+  [
+   "er-1925-114",
+   "e03ae86c0f2e7098b4ffe493f70186537d2fa39df71becb1d4fdee6ade89209d",
+   349
+  ],
+  [
+   "sima-1837-069",
+   "226feeeda6ecd65a413c71628b88e809a1577f38dcf54c1ae42947c3f8bcb2e5",
+   556
+  ],
+  [
+   "sima-1837-109",
+   "6fbf2e073db477af47db64f65d763cec25f0d5ebf76d7c39a37f9d0c3f5fbd92",
+   782
+  ],
+  [
+   "sima-1837-151",
+   "bd94fa544640a5f366a08f1ffe11529e276521d3a892b732f5e3115680539810",
+   1451
+  ],
+  [
+   "sima-1837-079",
+   "9bccc7f5864151873e69a672b7776bfbb614a35f67db0256cfe7188908d34e5a",
+   750
+  ],
+  [
+   "sima-1837-149",
+   "f7234bd21979ed681524e14332fc53686a806292902ecdaa3b37e2af0faab9a2",
+   1380
+  ]
+ ],
+ "new_nonSerbian_letters": [
+  "frus-frus1921v02-d904"
+ ],
+ "old_global": {
+  "witnesses": 11407,
+  "counts": [
+   14282939,
+   105125,
+   24294,
+   7846,
+   19072,
+   14998,
+   7327,
+   25250,
+   25758,
+   3612,
+   399,
+   141
+  ]
+ },
+ "new_global": {
+  "witnesses": 11449,
+  "counts": [
+   14304545,
+   106951,
+   27379,
+   9270,
+   20875,
+   15022,
+   8639,
+   30431,
+   37035,
+   3703,
+   400,
+   141
+  ]
+ },
+ "new_sections": {
+  "theoria": {
+   "witnesses": 460,
+   "counts": [
+    2559507,
+    6297,
+    5157,
+    2045,
+    4240,
+    1069,
+    1973,
+    7755,
+    10314,
+    723,
+    91,
+    23
+   ]
+  },
+  "drama": {
+   "witnesses": 144,
+   "counts": [
+    1527032,
+    13284,
+    2339,
+    730,
+    1689,
+    1521,
+    844,
+    2656,
+    4258,
+    243,
+    21,
+    19
+   ]
+  },
+  "vita": {
+   "witnesses": 215,
+   "counts": [
+    2315472,
+    15626,
+    6661,
+    2952,
+    3745,
+    2586,
+    2251,
+    6354,
+    9019,
+    1026,
+    148,
+    35
+   ]
+  },
+  "fabula": {
+   "witnesses": 379,
+   "counts": [
+    6001989,
+    54217,
+    11022,
+    2891,
+    8898,
+    8654,
+    3062,
+    10828,
+    9382,
+    1501,
+    126,
+    55
+   ]
+  },
+  "poesia": {
+   "witnesses": 1602,
+   "counts": [
+    285428,
+    1545,
+    248,
+    64,
+    428,
+    153,
+    110,
+    570,
+    495,
+    71,
+    2,
+    6
+   ]
+  },
+  "acta": {
+   "witnesses": 60,
+   "counts": [
+    45841,
+    119,
+    103,
+    41,
+    73,
+    14,
+    42,
+    190,
+    211,
+    11,
+    4,
+    0
+   ]
+  },
+  "epistulae": {
+   "witnesses": 2330,
+   "counts": [
+    758502,
+    1579,
+    1025,
+    194,
+    690,
+    390,
+    286,
+    696,
+    3068,
+    33,
+    6,
+    2
+   ]
+  },
+  "gens": {
+   "witnesses": 6327,
+   "counts": [
+    888454,
+    14464,
+    1032,
+    410,
+    1237,
+    665,
+    142,
+    1662,
+    650,
+    109,
+    3,
+    1
+   ]
+  }
+ },
+ "current_coverage": {
+  "theoria": {
+   "measured": 485
+  },
+  "drama": {
+   "measured": 144,
+   "bibliographic": 17
+  },
+  "vita": {
+   "measured": 219
+  },
+  "fabula": {
+   "measured": 224,
+   "analysis-only": 155,
+   "bibliographic": 3,
+   "unhosted-text": 1
+  },
+  "poesia": {
+   "measured": 1602
+  },
+  "acta": {
+   "bibliographic": 534,
+   "measured": 60
+  },
+  "epistulae": {
+   "measured": 2893,
+   "bibliographic": 698
+  },
+  "gens": {
+   "measured": 6736,
+   "bibliographic": 1126,
+   "measured-partial": 27
+  }
+ },
+ "total_witnesses": 12649,
+ "canonical_groups": 12040
+}

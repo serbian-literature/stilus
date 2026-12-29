@@ -54,7 +54,7 @@ function attachOriginColor(ctx,g,stage,legend,instance){
  const colors=new Map(instance.homeLayout.nodes.map(n=>[n.id,n.colour]));const fill=(node,c)=>{node.colour=c};
  const restore=()=>{for(const layout of [instance.homeLayout,instance.layout])for(const node of layout.nodes)fill(node,colors.get(node.id));legend.hidden=false;status.textContent='';instance.draw()};
  async function apply(){originChoice=picker.value;const selected=originChoice;if(!selected){restore();return}
-  if(!originGraphPromise)originGraphPromise=parse('data/lexical-origin/graph.json?v=morph1').catch(e=>{originGraphPromise=null;throw e});
+  if(!originGraphPromise)originGraphPromise=parse('data/lexical-origin/graph.json?v=morph2').catch(e=>{originGraphPromise=null;throw e});
   try{const d=await originGraphPromise;if(!wrapper.isConnected||picker.value!==selected)return;const map=g.mode==='pisci'?d.authors:d.works,values=g.nodes.map(n=>map[n.id]).filter(v=>v&&v[0]).map(v=>100*v[Number(selected)]/v[0]),max=Math.max(0.01,...values);if(!values.length){restore();status.textContent=tr(ctx,'Nema merljivih čvorova za ovaj prikaz.','No measurable nodes in this view.');return}
    for(const layout of [instance.homeLayout,instance.layout])for(const node of layout.nodes){const v=map[node.id],share=v&&v[0]?100*v[Number(selected)]/v[0]:null;node.originShare=share;fill(node,share==null?'#999999':'hsl(42 68% '+(82-52*(share/max))+'%)')}
    legend.hidden=true;status.textContent=tr(ctx,'Udeo potvrđenih oblika: svetlo 0%, tamno ','Attested form share: light 0%, dark ')+ctx.num(max,3)+'%; '+tr(ctx,'sivo = nemerljivo. Obojene su samo tačno analizirane verzije; veze su nepromenjene.','grey = unmeasurable. Only exact analysed versions are coloured; links remain unchanged.');instance.draw()
