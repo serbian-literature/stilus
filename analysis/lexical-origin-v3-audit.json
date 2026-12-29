@@ -415,7 +415,7 @@
    "measured": 1602
   },
   "acta": {
-   "bibliographic": 534,
+   "bibliographic": 1273,
    "measured": 60
   },
   "epistulae": {
@@ -429,5 +429,13 @@
   }
  },
  "total_witnesses": 12649,
- "canonical_groups": 12040
+ "canonical_groups": 12040,
+ "ACTA_metadata_reconciliation": {
+  "pinned_commit": "29851980c05a12834686e60c7f8a11fd85215d5a",
+  "records": 1333,
+  "source_text_witnesses": 60,
+  "bibliography_only": 1273,
+  "verified_unchanged_source_blobs": 51,
+  "verified_cross_section_source_hashes": 9
+ }
 }

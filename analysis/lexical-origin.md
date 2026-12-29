@@ -47,3 +47,5 @@ We independently reproduced every previously eligible witness (12,014) against t
 The analytic token totals describe exact source witnesses (which can include documentary author/title labels in source bytes). The reader excludes explicit paratext and speaker labels from *displayed passage* highlighting. These filtered passage counts should not be conflated with source-wide denominators.
 
 Sources: https://kaikki.org/dictionary/Serbo-Croatian/index.html; https://hdl.handle.net/11356/1233; https://hjp.znanje.hr/; per-lemma links in dictionary.json. Further attribution: Tatu Ylonen, “Wiktextract: Wiktionary as Machine-Readable Structured Data,” LREC 2022.
+
+The subsequent ACTA catalogue update was reconciled at commit 29851980c05a12834686e60c7f8a11fd85215d5a: 1,333 entries, 60 verified original source witnesses and 1,273 bibliographic entries. The 51 direct-source Git blobs and 9 cross-section source hashes match the previous exact inputs. Only availability metadata changed; no lexical denominator or occurrence count changed.
